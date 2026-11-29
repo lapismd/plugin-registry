@@ -1,5 +1,5 @@
 {
   "alg": "ed25519",
   "keyId": "lapis-registry-2026-06",
-  "sig": "kiVtN9Tx5BxlSHKUFixcciGeXQ9Rsjed/2Jt+gvWCjkCxJWLNpEGtrR7SbGQjskqNB1+Xp/Qn7QysWBhr1gmAg=="
+  "sig": "9sZpPOlggZ3gWSirF+CjpsiI7U6ERQSB9K0apBebLejgQN4i6UMbf9EKBX0e3BOBqLT5QOhQQgvxus1UYMujBA=="
 }
