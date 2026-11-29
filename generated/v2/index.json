@@ -84,6 +84,46 @@
     },
     {
       "appearance": {
+        "accent": "#2563EB",
+        "icon": "table-2"
+      },
+      "author": "Lapis Notes",
+      "authorUrl": "https://github.com/lapismd",
+      "badges": [
+        "official",
+        "verified"
+      ],
+      "categories": [
+        "finance",
+        "productivity"
+      ],
+      "channel": "official",
+      "contributes": {},
+      "description": "Beancount Studio for Lapis Notes ledger workspaces",
+      "detail": "plugins/beancount.json",
+      "id": "beancount",
+      "latestRelease": {
+        "bundleSize": 1093361,
+        "releasedAt": "2026-11-29T18:41:55.000Z"
+      },
+      "latestVersion": "0.1.3",
+      "links": {},
+      "minAppVersion": "0.0.1",
+      "name": "Beancount",
+      "owner": {
+        "name": "Lapis Notes",
+        "url": "https://github.com/lapismd/lapis-plugin-beancount",
+        "verified": true
+      },
+      "platforms": [
+        "web",
+        "desktop"
+      ],
+      "schemaVersion": 2,
+      "status": "active"
+    },
+    {
+      "appearance": {
         "accent": "#E11D48",
         "icon": "bookmark"
       },
@@ -762,7 +802,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "kiVtN9Tx5BxlSHKUFixcciGeXQ9Rsjed/2Jt+gvWCjkCxJWLNpEGtrR7SbGQjskqNB1+Xp/Qn7QysWBhr1gmAg=="
+      "sig": "9sZpPOlggZ3gWSirF+CjpsiI7U6ERQSB9K0apBebLejgQN4i6UMbf9EKBX0e3BOBqLT5QOhQQgvxus1UYMujBA=="
     }
   ]
 }
