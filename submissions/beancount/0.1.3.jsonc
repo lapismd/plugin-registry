@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_release",
+  "client_payload": {
+    "asset_name": "beancount-0.1.3.lapis-plugin",
+    "package_name": "@lapis-notes/lapis-plugin-beancount",
+    "plugin_id": "beancount",
+    "release_tag": "v0.1.3",
+    "repository": "lapismd/lapis-plugin-beancount",
+    "source_commit": "244a1c6ad45eeef8f8fee69a3fa9918dd1a2b5c1",
+    "version": "0.1.3",
+  },
+}
