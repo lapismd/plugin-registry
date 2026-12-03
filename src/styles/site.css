@@ -1622,7 +1622,7 @@ html.has-gallery-dialog {
 
 .button-primary:focus-visible,
 .button-icon:focus-visible,
-.action-menu__popover a:focus-visible {
+.action-menu__popover > [role="menuitem"]:focus-visible {
   outline: 2px solid var(--lapis-primary);
   outline-offset: 2px;
 }
@@ -1650,21 +1650,27 @@ html.has-gallery-dialog {
   display: none;
 }
 
-.action-menu__popover a,
-.action-menu__popover [data-menu-disabled] {
+.action-menu__popover > [role="menuitem"] {
   display: flex;
   align-items: center;
   gap: 10px;
   min-height: 36px;
+  border: 0;
   border-radius: 6px;
   padding: 8px 12px;
+  background: transparent;
   color: var(--lapis-ink-muted);
   font-size: 14px;
   line-height: 20px;
+  text-align: start;
 }
 
-.action-menu__popover a:hover,
-.action-menu__popover a:focus-visible {
+.action-menu__popover > button[role="menuitem"] {
+  cursor: pointer;
+}
+
+.action-menu__popover
+  > [role="menuitem"]:not([aria-disabled="true"]):is(:hover, :focus-visible) {
   background: var(--lapis-surface-3);
   color: #fff;
 }

@@ -21,7 +21,17 @@ test("version selector opens a shareable older release with its own archive and 
     page.getByRole("link", { name: "Install in Lapis", exact: true }),
   ).toHaveAttribute("href", "lapis://plugins?id=lapis-graph&version=2026.6.6");
   await page.getByRole("button", { name: "More actions" }).click();
-  await page.getByRole("menuitem", { name: "Installation help" }).click();
+  const help = page.getByRole("menuitem", { name: "Installation help" });
+  const archive = page.getByRole("menuitem", {
+    name: "Download .lapis-plugin",
+  });
+  const helpIcon = await help.locator("svg").boundingBox();
+  const archiveIcon = await archive.locator("svg").boundingBox();
+  expect(archiveIcon).not.toBeNull();
+  expect(helpIcon?.x).toBe(archiveIcon?.x);
+  await help.focus();
+  await expect(help).toBeFocused();
+  await help.press("Enter");
   const dialog = page.getByRole("dialog", { name: "Install Graph 2026.6.6" });
   await expect(dialog).toBeVisible();
   const download = dialog.getByRole("link", {
