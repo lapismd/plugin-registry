@@ -1111,7 +1111,30 @@
     {
       "appearance": {
         "accent": "#8B5CF6",
-        "icon": "list-checks"
+        "icon": "list-checks",
+        "logo": {
+          "alt": "Calendar with a checked task",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "5969ed7bc3ac1fc9e930e92063e42e3b3bf1e5015bd4f6348ce00f992d3de83c",
+              "size": 59821,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-tasks/208a0295417768b043b5d2858043435bbf3923e2/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/tasks/5969ed7bc3ac1fc9e930e92063e42e3b3bf1e5015bd4f6348ce00f992d3de83c.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "1898b301875ca26cf79d2400785475be231bd79b6f08dd8934eee3f28d83209b",
+              "size": 55953,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-tasks/208a0295417768b043b5d2858043435bbf3923e2/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/tasks/1898b301875ca26cf79d2400785475be231bd79b6f08dd8934eee3f28d83209b.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://github.com/lapismd",
@@ -1216,7 +1239,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "zAxF87xsTpmUj5iDNpkrLu3TPLCUJqXWhX5TGKVYnjfPYS4Kkp5Ae3tUOCUPvcuZsH0Yr/pev05KPCUMt5y0DQ=="
+      "sig": "sPsosUHWP5l7D2/jDkOEF8GdSzCpijCJSDJxhdN7HQtQqSoqj4cHSjsi0Pj2uT2zYNTq7DlilMTyktN0MFBlDg=="
     }
   ]
 }
