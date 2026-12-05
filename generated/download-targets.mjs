@@ -284,6 +284,12 @@ export const downloadTargets = {
       "status": "active",
       "version": "0.5.1"
     },
+    "history@0.5.2": {
+      "originUrl": "https://github.com/lapismd/lapis-plugins/releases/download/history%400.5.2/history-0.5.2.lapis-plugin",
+      "pluginId": "history",
+      "status": "active",
+      "version": "0.5.2"
+    },
     "lapis-canvas@0.2.0": {
       "originUrl": "https://github.com/lapismd/lapis-plugins/releases/download/canvas%400.2.0/lapis-canvas-0.2.0.lapis-plugin",
       "pluginId": "lapis-canvas",
