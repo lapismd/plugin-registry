@@ -44,7 +44,30 @@
     {
       "appearance": {
         "accent": "#14B8A6",
-        "icon": "table-2"
+        "icon": "table-2",
+        "logo": {
+          "alt": "Grouped note cards",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "838f9c9812bf0b5ac6eed0e9b6908842e88ad8b9a8f4376fbfafad5b243234f4",
+              "size": 73075,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/bases/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/bases/838f9c9812bf0b5ac6eed0e9b6908842e88ad8b9a8f4376fbfafad5b243234f4.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "c1dc769fb1342d8d481a6fce331feb3f768413e58fd1f2f7b717ded05711d8f7",
+              "size": 67784,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/bases/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/bases/c1dc769fb1342d8d481a6fce331feb3f768413e58fd1f2f7b717ded05711d8f7.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes Bases",
       "authorUrl": "https://app.lapis.md/",
@@ -85,7 +108,30 @@
     {
       "appearance": {
         "accent": "#2563EB",
-        "icon": "table-2"
+        "icon": "table-2",
+        "logo": {
+          "alt": "Open accounting ledger",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "dae8fa1b9696d97bf50f7d5a252ebf74832bc7fd097432f9cd0cfe3cf3bf83ef",
+              "size": 70444,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-beancount/2338fcf968f5675feed94ee0959a35beb5e5cc39/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/beancount/dae8fa1b9696d97bf50f7d5a252ebf74832bc7fd097432f9cd0cfe3cf3bf83ef.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "8fb1d063e2b7cd2abf463c7e0ddb9777ee5962182ac4251b9de3ba4089925df4",
+              "size": 68844,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-beancount/2338fcf968f5675feed94ee0959a35beb5e5cc39/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/beancount/8fb1d063e2b7cd2abf463c7e0ddb9777ee5962182ac4251b9de3ba4089925df4.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://github.com/lapismd",
@@ -125,7 +171,30 @@
     {
       "appearance": {
         "accent": "#E11D48",
-        "icon": "bookmark"
+        "icon": "bookmark",
+        "logo": {
+          "alt": "Folder with a ribbon bookmark",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "3f59e871d089c71f38b4e703ddd6073b964a2842eb0fae28c40d525c0302acd5",
+              "size": 49748,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/bookmarks/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/bookmarks/3f59e871d089c71f38b4e703ddd6073b964a2842eb0fae28c40d525c0302acd5.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "a72a0e746d9e31a682b8fe7d2d281e8a236365d4bea5599a56404c4b6e54e5e8",
+              "size": 50937,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/bookmarks/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/bookmarks/a72a0e746d9e31a682b8fe7d2d281e8a236365d4bea5599a56404c4b6e54e5e8.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://github.com/lapismd",
@@ -165,7 +234,30 @@
     {
       "appearance": {
         "accent": "#6366F1",
-        "icon": "history"
+        "icon": "history",
+        "logo": {
+          "alt": "Document history clock",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "11bc2ff6f564309faf32d2326882d2589bd66c894ca2f8122c1756ce902ce299",
+              "size": 59804,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/history/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/history/11bc2ff6f564309faf32d2326882d2589bd66c894ca2f8122c1756ce902ce299.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "48285b8bbdeab55d8924cb196151b5e0af60935b4abf56282fc83a372be9abc6",
+              "size": 59309,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/history/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/history/48285b8bbdeab55d8924cb196151b5e0af60935b4abf56282fc83a372be9abc6.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://github.com/lapismd",
@@ -205,7 +297,30 @@
     {
       "appearance": {
         "accent": "#8B5CF6",
-        "icon": "network"
+        "icon": "network",
+        "logo": {
+          "alt": "Connected note cards",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "2588726367ce2a272218cb906c9582e949eb38a1e1c5885e8571f5d84a759a65",
+              "size": 48217,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/canvas/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-canvas/2588726367ce2a272218cb906c9582e949eb38a1e1c5885e8571f5d84a759a65.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "f6159c6e548fdfa43542d0ab88daecf0f96e2b9ce6df64af6666ba3e76d33108",
+              "size": 45833,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/canvas/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-canvas/f6159c6e548fdfa43542d0ab88daecf0f96e2b9ce6df64af6666ba3e76d33108.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -244,7 +359,30 @@
     {
       "appearance": {
         "accent": "#06B6D4",
-        "icon": "table-2"
+        "icon": "table-2",
+        "logo": {
+          "alt": "File with a spreadsheet grid and comma",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "1287b32efd1cf6741e5bd8342753f14eaaecd5ae2761b58df12ceaa0fd46ba13",
+              "size": 66444,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/csv/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-csv/1287b32efd1cf6741e5bd8342753f14eaaecd5ae2761b58df12ceaa0fd46ba13.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "940f93166df1ae792a0a072c406ac1e8e224cd8a8e50088949f1adb75ac92899",
+              "size": 66299,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/csv/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-csv/940f93166df1ae792a0a072c406ac1e8e224cd8a8e50088949f1adb75ac92899.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -283,7 +421,30 @@
     {
       "appearance": {
         "accent": "#8B5CF6",
-        "icon": "file-text"
+        "icon": "file-text",
+        "logo": {
+          "alt": "Formatted document with an inset image",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "4517b5c2bf9049a2d2f71667096ea086fb8451e88eebdfc00bf1dc99fd494190",
+              "size": 65473,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-docx/4517b5c2bf9049a2d2f71667096ea086fb8451e88eebdfc00bf1dc99fd494190.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "87a316cef573fab0ae3dd69308f9d401023b5ce5b4428b1b70d1176b3929e708",
+              "size": 61968,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-docx/87a316cef573fab0ae3dd69308f9d401023b5ce5b4428b1b70d1176b3929e708.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -322,7 +483,30 @@
     {
       "appearance": {
         "accent": "#8B5CF6",
-        "icon": "network"
+        "icon": "network",
+        "logo": {
+          "alt": "Network of linked notes",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "a8efac8d8da9aaf8ba34cf2df2a8e71ed18c14a2c6e1063a2dc734b3f585e15d",
+              "size": 35331,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/graph/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-graph/a8efac8d8da9aaf8ba34cf2df2a8e71ed18c14a2c6e1063a2dc734b3f585e15d.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "a14696270bfdcad4463a50a0fa454f6f98f80615f3c69c643dc54411b0dc769c",
+              "size": 35337,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/graph/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-graph/a14696270bfdcad4463a50a0fa454f6f98f80615f3c69c643dc54411b0dc769c.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -362,7 +546,30 @@
     {
       "appearance": {
         "accent": "#F97316",
-        "icon": "list-checks"
+        "icon": "list-checks",
+        "logo": {
+          "alt": "Hash with a warning triangle",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "c767187c1b5b731649003c4fab1e64be1853055b58277849222ebccf926b7ace",
+              "size": 57710,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/markdown-lint/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-markdown-lint/c767187c1b5b731649003c4fab1e64be1853055b58277849222ebccf926b7ace.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "9c5bb2c597914880a389f70abd6e1798a97f6cc21fe0187b881764f4e5758fad",
+              "size": 58067,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/markdown-lint/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-markdown-lint/9c5bb2c597914880a389f70abd6e1798a97f6cc21fe0187b881764f4e5758fad.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -402,7 +609,30 @@
     {
       "appearance": {
         "accent": "#8B5CF6",
-        "icon": "file-code-2"
+        "icon": "file-code-2",
+        "logo": {
+          "alt": "Notebook with a play button and chart",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "af26b783510a839edc907bec954abbe2673e6688769740ce6411b5ec204e38f4",
+              "size": 66753,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-notebook/1620e4f27c59a7ac1e21f7237017f5cbbf177d9b/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-notebook/af26b783510a839edc907bec954abbe2673e6688769740ce6411b5ec204e38f4.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "d3100de0022cf7ae90477b88feaa47cfddfd6e00c9c6a698ad52d18e4453ca0a",
+              "size": 67692,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-notebook/1620e4f27c59a7ac1e21f7237017f5cbbf177d9b/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-notebook/d3100de0022cf7ae90477b88feaa47cfddfd6e00c9c6a698ad52d18e4453ca0a.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://github.com/lapismd",
@@ -442,7 +672,30 @@
     {
       "appearance": {
         "accent": "#8B5CF6",
-        "icon": "file-text"
+        "icon": "file-text",
+        "logo": {
+          "alt": "Stack of fixed-layout pages",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "3ddfeae6ac50305c916ffaf1eeef8b2d97b2ab192b0c6dd1d0610877fe7f3170",
+              "size": 64185,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/pdf/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-pdf/3ddfeae6ac50305c916ffaf1eeef8b2d97b2ab192b0c6dd1d0610877fe7f3170.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "0866d93ae8d90abb0607e86ca2e11a1ff5584668b4dbfaf11349d33473c3ee56",
+              "size": 63131,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/pdf/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-pdf/0866d93ae8d90abb0607e86ca2e11a1ff5584668b4dbfaf11349d33473c3ee56.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -481,7 +734,30 @@
     {
       "appearance": {
         "accent": "#42AFFA",
-        "icon": "presentation"
+        "icon": "presentation",
+        "logo": {
+          "alt": "Presentation screen on a tripod",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "814a3bbbc3d6030f3f5b47faceaf3c9031e30cf0f2f8726e12f57b619cfc1040",
+              "size": 47332,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/slides/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-slides/814a3bbbc3d6030f3f5b47faceaf3c9031e30cf0f2f8726e12f57b619cfc1040.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "08d34be7df8fbb4b2d03c887bc7de2d56603be4e5b48846450caf4bb26b5e0f1",
+              "size": 46921,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/slides/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-slides/08d34be7df8fbb4b2d03c887bc7de2d56603be4e5b48846450caf4bb26b5e0f1.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -521,7 +797,30 @@
     {
       "appearance": {
         "accent": "#0EA5E9",
-        "icon": "file-code-2"
+        "icon": "file-code-2",
+        "logo": {
+          "alt": "Braces around an insertion caret",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "b55471f779787dc7dd755a290fc62b28c75f6100298a627bb9ace0a587a4d61d",
+              "size": 47987,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/source-editor/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-source-editor/b55471f779787dc7dd755a290fc62b28c75f6100298a627bb9ace0a587a4d61d.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "a09fdefc927231f144829d285f6bbaa878273bf33a9de4ac20831bd20a5433c5",
+              "size": 67452,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/source-editor/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-source-editor/a09fdefc927231f144829d285f6bbaa878273bf33a9de4ac20831bd20a5433c5.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -561,7 +860,30 @@
     {
       "appearance": {
         "accent": "#8B5CF6",
-        "icon": "file-text"
+        "icon": "file-text",
+        "logo": {
+          "alt": "Alternating speaker turns",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "a09c42ceef070561f5315b9b429925db99e541a4f12db8203a9843440f762bc1",
+              "size": 54192,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/transcripts/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-transcripts/a09c42ceef070561f5315b9b429925db99e541a4f12db8203a9843440f762bc1.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "f434999c4bdbc1bca3eab3c874f27ddb5d79424893edf0e5a594dd1309aa5758",
+              "size": 52265,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/transcripts/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/lapis-transcripts/f434999c4bdbc1bca3eab3c874f27ddb5d79424893edf0e5a594dd1309aa5758.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -600,7 +922,30 @@
     {
       "appearance": {
         "accent": "#2563EB",
-        "icon": "file-text"
+        "icon": "file-text",
+        "logo": {
+          "alt": "Fountain pen nib",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "63c4dc29cf36f5308a409b4adef95f3f44f64e9f5c75a58b622848fdde1746e6",
+              "size": 30865,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/markdown/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/markdown/63c4dc29cf36f5308a409b4adef95f3f44f64e9f5c75a58b622848fdde1746e6.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "57054c187782b3b0ebc0c1a468bfc1e2d1779d3aa90ae3c6b4c5a283dde2ae0b",
+              "size": 31156,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/markdown/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/markdown/57054c187782b3b0ebc0c1a468bfc1e2d1779d3aa90ae3c6b4c5a283dde2ae0b.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://github.com/lapismd",
@@ -640,7 +985,30 @@
     {
       "appearance": {
         "accent": "#F59E0B",
-        "icon": "search"
+        "icon": "search",
+        "logo": {
+          "alt": "Magnifying glass over text",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "b7f2847a808b0009e47687c0d150360851ec08777197dd8645cd2494a5468435",
+              "size": 55373,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/search/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/search/b7f2847a808b0009e47687c0d150360851ec08777197dd8645cd2494a5468435.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "a48d0262c86051c72886a0053e1275088c61806a0ece208baa4218b126179398",
+              "size": 56866,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/search/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/search/a48d0262c86051c72886a0053e1275088c61806a0ece208baa4218b126179398.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://github.com/lapismd",
@@ -680,7 +1048,30 @@
     {
       "appearance": {
         "accent": "#22C55E",
-        "icon": "spell-check-2"
+        "icon": "spell-check-2",
+        "logo": {
+          "alt": "Proofreading mark and check",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "fdd297b0a3e382da730bea152baafce51a9b70b00f0ffefc329d5b67ff66bf91",
+              "size": 58635,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/spellcheck/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/spellcheck/fdd297b0a3e382da730bea152baafce51a9b70b00f0ffefc329d5b67ff66bf91.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "9297d4c6778690d9622461cab8c843b1513f2cae7f113a9cd28289593942b1a2",
+              "size": 55933,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/spellcheck/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/spellcheck/9297d4c6778690d9622461cab8c843b1513f2cae7f113a9cd28289593942b1a2.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://app.lapis.md/",
@@ -759,7 +1150,30 @@
     {
       "appearance": {
         "accent": "#06B6D4",
-        "icon": "whole-word"
+        "icon": "whole-word",
+        "logo": {
+          "alt": "Text with tally marks and a clock",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "7b6d4557c5de54ad1f17f893716d29373e1bc730645bafc196d409de10b60cb6",
+              "size": 71332,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/wordcount/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/wordcount/7b6d4557c5de54ad1f17f893716d29373e1bc730645bafc196d409de10b60cb6.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "dc5335ad1a5ccaf674f3f7b9ae503905088cc7f1296c1e31a105ea81374c8b08",
+              "size": 69569,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/wordcount/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/wordcount/dc5335ad1a5ccaf674f3f7b9ae503905088cc7f1296c1e31a105ea81374c8b08.png",
+              "width": 256
+            }
+          }
+        }
       },
       "author": "Lapis Notes",
       "authorUrl": "https://github.com/lapismd",
@@ -802,7 +1216,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "9sZpPOlggZ3gWSirF+CjpsiI7U6ERQSB9K0apBebLejgQN4i6UMbf9EKBX0e3BOBqLT5QOhQQgvxus1UYMujBA=="
+      "sig": "zAxF87xsTpmUj5iDNpkrLu3TPLCUJqXWhX5TGKVYnjfPYS4Kkp5Ae3tUOCUPvcuZsH0Yr/pev05KPCUMt5y0DQ=="
     }
   ]
 }

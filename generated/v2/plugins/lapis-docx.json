@@ -1,7 +1,30 @@
 {
   "appearance": {
     "accent": "#8B5CF6",
-    "icon": "file-text"
+    "icon": "file-text",
+    "logo": {
+      "alt": "Formatted document with an inset image",
+      "images": {
+        "dark": {
+          "height": 256,
+          "mediaType": "image/png",
+          "sha256": "4517b5c2bf9049a2d2f71667096ea086fb8451e88eebdfc00bf1dc99fd494190",
+          "size": 65473,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/icon-dark.png",
+          "url": "https://registry.lapis.md/v2/assets/lapis-docx/4517b5c2bf9049a2d2f71667096ea086fb8451e88eebdfc00bf1dc99fd494190.png",
+          "width": 256
+        },
+        "light": {
+          "height": 256,
+          "mediaType": "image/png",
+          "sha256": "87a316cef573fab0ae3dd69308f9d401023b5ce5b4428b1b70d1176b3929e708",
+          "size": 61968,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/icon-light.png",
+          "url": "https://registry.lapis.md/v2/assets/lapis-docx/87a316cef573fab0ae3dd69308f9d401023b5ce5b4428b1b70d1176b3929e708.png",
+          "width": 256
+        }
+      }
+    }
   },
   "author": "Lapis Notes",
   "authorAvatarUrl": "https://gravatar.com/avatar/f7226d5f9cf07af2a6a60d3ab11413abb9d2e2eb60f2d5cce17356845a166155?size=256&d=initials",
@@ -18,7 +41,7 @@
           "mediaType": "image/webp",
           "sha256": "4949592de11ed786b54a15f1758d9e52cef7368ca79dac44c8d30537bd98f47f",
           "size": 155750,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/docx/registry-assets/gallery/embedded-note.dark.webp",
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/gallery/embedded-note.dark.webp",
           "url": "https://registry.lapis.md/v2/assets/lapis-docx/4949592de11ed786b54a15f1758d9e52cef7368ca79dac44c8d30537bd98f47f.webp",
           "width": 2400
         },
@@ -27,7 +50,7 @@
           "mediaType": "image/webp",
           "sha256": "51efa8da28de0d968a8cc302045b52adba71410d9f2760d47fd00d069dffef07",
           "size": 155596,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/docx/registry-assets/gallery/embedded-note.full.webp",
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/gallery/embedded-note.full.webp",
           "url": "https://registry.lapis.md/v2/assets/lapis-docx/51efa8da28de0d968a8cc302045b52adba71410d9f2760d47fd00d069dffef07.webp",
           "width": 2400
         },
@@ -36,7 +59,7 @@
           "mediaType": "image/webp",
           "sha256": "fd87ba79d2a4ecdcf421621b561df8f8eb0991f0ccb4e03fa18bd8f0b51aefd5",
           "size": 127096,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/docx/registry-assets/gallery/embedded-note.light.webp",
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/gallery/embedded-note.light.webp",
           "url": "https://registry.lapis.md/v2/assets/lapis-docx/fd87ba79d2a4ecdcf421621b561df8f8eb0991f0ccb4e03fa18bd8f0b51aefd5.webp",
           "width": 2400
         },
@@ -45,7 +68,7 @@
           "mediaType": "image/webp",
           "sha256": "d7788c67ee2ac482a3bc27ca1ccdc81426b14785ca3cad68e115bf9e7191f422",
           "size": 59260,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/docx/registry-assets/gallery/embedded-note.preview.webp",
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/gallery/embedded-note.preview.webp",
           "url": "https://registry.lapis.md/v2/assets/lapis-docx/d7788c67ee2ac482a3bc27ca1ccdc81426b14785ca3cad68e115bf9e7191f422.webp",
           "width": 1200
         }
@@ -75,7 +98,7 @@
           "mediaType": "image/webp",
           "sha256": "6f5926b6b07b17dac69d758b6b92c001984ab925129a1c1b4a393b382dc8d2f2",
           "size": 101344,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/docx/registry-assets/banner.dark.webp",
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/banner.dark.webp",
           "url": "https://registry.lapis.md/v2/assets/lapis-docx/6f5926b6b07b17dac69d758b6b92c001984ab925129a1c1b4a393b382dc8d2f2.webp",
           "width": 2400
         },
@@ -84,7 +107,7 @@
           "mediaType": "image/webp",
           "sha256": "80eb56902e0d2ca4ffd684c8924eed933e5087e73f12c23bc21d4bb056a9b490",
           "size": 106848,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/docx/registry-assets/banner.full.webp",
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/banner.full.webp",
           "url": "https://registry.lapis.md/v2/assets/lapis-docx/80eb56902e0d2ca4ffd684c8924eed933e5087e73f12c23bc21d4bb056a9b490.webp",
           "width": 2400
         },
@@ -93,7 +116,7 @@
           "mediaType": "image/webp",
           "sha256": "95ed0e9ae568728656dd9e0111e55ea5f4b8b18b7352be0e4a36f5ba54d29b70",
           "size": 101394,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/docx/registry-assets/banner.light.webp",
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/banner.light.webp",
           "url": "https://registry.lapis.md/v2/assets/lapis-docx/95ed0e9ae568728656dd9e0111e55ea5f4b8b18b7352be0e4a36f5ba54d29b70.webp",
           "width": 2400
         },
@@ -102,7 +125,7 @@
           "mediaType": "image/webp",
           "sha256": "ed1dd809387ef49d1be90010202a08e40b2c66f67c8ea60e848f5904333338fd",
           "size": 57916,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/docx/registry-assets/banner.preview.webp",
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/docx/registry-assets/banner.preview.webp",
           "url": "https://registry.lapis.md/v2/assets/lapis-docx/ed1dd809387ef49d1be90010202a08e40b2c66f67c8ea60e848f5904333338fd.webp",
           "width": 1200
         }
@@ -120,7 +143,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "RAQZP9urhED502E6yDp5rMP0fdx7yERx4iEjDa53WTv6C0pLX/aAKfdfwJg34scdLOO8vC9ab6nInaRXW9FCCQ=="
+      "sig": "lcA5OZpJnDOb7ldZuadZ/si2DZHO13SNHpPKODdYaLKy4jK1cAnsMM/mA9phm3ABQA2tAN9nNwNO/0YDzggfDw=="
     }
   ],
   "status": "active",
