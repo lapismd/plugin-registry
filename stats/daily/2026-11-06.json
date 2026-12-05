@@ -1,0 +1,17 @@
+{
+  "dataset": "lapis_plugin_downloads_v1",
+  "date": "2026-11-06",
+  "generatedAt": "2026-12-04T23:51:53.446Z",
+  "metric": "approximate_redirect_requests",
+  "rows": [
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.0"
+    }
+  ],
+  "schemaVersion": 1
+}

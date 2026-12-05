@@ -1,0 +1,65 @@
+{
+  "dataset": "lapis_plugin_downloads_v1",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-04T23:51:53.446Z",
+  "metric": "approximate_redirect_requests",
+  "rows": [
+    {
+      "action": "unknown",
+      "count": 3,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "bases",
+      "version": "0.4.4"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "bookmarks",
+      "version": "0.1.15"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "lapis-markdown-lint",
+      "version": "0.1.5"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "lapis-notebook",
+      "version": "0.2.2"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.14"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.11"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "tasks",
+      "version": "0.4.0"
+    }
+  ],
+  "schemaVersion": 1
+}

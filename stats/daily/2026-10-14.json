@@ -1,0 +1,49 @@
+{
+  "dataset": "lapis_plugin_downloads_v1",
+  "date": "2026-10-14",
+  "generatedAt": "2026-12-04T23:51:53.446Z",
+  "metric": "approximate_redirect_requests",
+  "rows": [
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "2026.6.6"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "lapis-graph",
+      "version": "2026.6.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.0"
+    },
+    {
+      "action": "unknown",
+      "count": 3,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "wordcount",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "wordcount",
+      "version": "0.1.2"
+    }
+  ],
+  "schemaVersion": 1
+}

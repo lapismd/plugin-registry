@@ -1,0 +1,121 @@
+{
+  "dataset": "lapis_plugin_downloads_v1",
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-04T23:51:53.446Z",
+  "metric": "approximate_redirect_requests",
+  "rows": [
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.4.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.15"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "history",
+      "version": "0.5.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.4.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.12"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "lapis-csv",
+      "version": "0.2.12"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "lapis-docx",
+      "version": "0.2.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.15"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "lapis-graph",
+      "version": "0.1.15"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.14"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.11"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.15"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.4.0"
+    },
+    {
+      "action": "unknown",
+      "count": 1,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "wordcount",
+      "version": "0.1.5"
+    }
+  ],
+  "schemaVersion": 1
+}

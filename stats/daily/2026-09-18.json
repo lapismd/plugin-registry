@@ -1,0 +1,97 @@
+{
+  "dataset": "lapis_plugin_downloads_v1",
+  "date": "2026-09-18",
+  "generatedAt": "2026-12-04T23:51:53.446Z",
+  "metric": "approximate_redirect_requests",
+  "rows": [
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "ai",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-markdown-lint",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "spellcheck",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "wordcount",
+      "version": "0.1.1"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "lapis_plugin_downloads_v1",
+  "date": "2026-11-28",
+  "generatedAt": "2026-12-04T23:51:53.446Z",
+  "metric": "approximate_redirect_requests",
+  "rows": [
+    {
+      "action": "unknown",
+      "count": 41,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "wordcount",
+      "version": "0.1.5"
+    }
+  ],
+  "schemaVersion": 1
+}
