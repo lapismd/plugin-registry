@@ -1,0 +1,129 @@
+{
+  "dataset": "lapis_plugin_downloads_v1",
+  "date": "2026-11-27",
+  "generatedAt": "2026-12-04T23:51:53.446Z",
+  "metric": "approximate_redirect_requests",
+  "rows": [
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.4.4"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.15"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.5.1"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.4.4"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.12"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-docx",
+      "version": "0.2.3"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.15"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-markdown-lint",
+      "version": "0.1.5"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-notebook",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-pdf",
+      "version": "0.2.3"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.14"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.11"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "spellcheck",
+      "version": "0.1.6"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.4.0"
+    }
+  ],
+  "schemaVersion": 1
+}
