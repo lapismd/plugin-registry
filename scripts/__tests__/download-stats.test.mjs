@@ -22,8 +22,8 @@ const generatedAt = "2026-02-03T04:17:00.000Z";
 test("Analytics query uses sampling-aware counts and a bounded UTC day", () => {
   const query = createAnalyticsQuery("2026-02-01");
   assert.match(query, /SUM\(_sample_interval\) AS count/);
-  assert.match(query, /timestamp >= '2026-02-01 00:00:00'/);
-  assert.match(query, /timestamp < '2026-02-02 00:00:00'/);
+  assert.match(query, /timestamp >= toDateTime\('2026-02-01 00:00:00'\)/);
+  assert.match(query, /timestamp < toDateTime\('2026-02-02 00:00:00'\)/);
   assert.match(query, /FROM lapis_plugin_downloads_v1/);
   assert.match(query, /FORMAT JSON$/);
 });
@@ -126,7 +126,9 @@ test("aggregation stages all API responses before publishing and backfills gaps"
       accountId: "account-id",
       apiToken: "analytics-token",
       fetchImpl: async (_url, init) => {
-        const date = /timestamp >= '(\d{4}-\d{2}-\d{2})/.exec(init.body)?.[1];
+        const date = /timestamp >= toDateTime\('(\d{4}-\d{2}-\d{2})/.exec(
+          init.body,
+        )?.[1];
         queried.push(date);
         assert.equal(init.headers.authorization, "Bearer analytics-token");
         return Response.json({
@@ -291,3 +293,26 @@ async function withTempRoot(callback) {
     await fs.rm(root, { recursive: true, force: true });
   }
 }
+
+test("an expired missing UTC day fails before any queries or writes", async () => {
+  await withTempRoot(async (root) => {
+    let queries = 0;
+    await assert.rejects(
+      aggregateDownloadStats({
+        rootDirectory: root,
+        cutoverDate: "2026-09-04",
+        today: "2026-12-04",
+        generatedAt,
+        accountId: "account",
+        apiToken: "token",
+        fetchImpl: async () => {
+          queries++;
+          return Response.json({ data: [], rows: 0 });
+        },
+      }),
+      /2026-09-04.*retention/,
+    );
+    assert.equal(queries, 0);
+    await assert.rejects(fs.access(path.join(root, "stats")));
+  });
+});

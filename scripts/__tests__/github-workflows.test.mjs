@@ -133,29 +133,25 @@ test("download statistics use delayed immutable snapshots and a stats-only deplo
     new URL(".github/workflows/download-stats.yml", repoRoot),
     "utf8",
   );
-  const productionLookup = workflow.indexOf("Read deployed production commit");
-  const aggregation = workflow.indexOf("Aggregate missing immutable UTC days");
-  const commit = workflow.indexOf("Commit immutable snapshots");
-  const guard = workflow.indexOf("Check automatic deployment boundary");
-  const deploy = workflow.indexOf("Deploy statistics-only update");
+  const publish = await readFile(
+    new URL(".github/workflows/publish.yml", repoRoot),
+    "utf8",
+  );
   assert.match(workflow, /cron: "17 4 \* \* \*"/);
-  assert.match(workflow, /DOWNLOAD_STATS_AUTOMATION_APPROVED == 'true'/);
+  assert.match(workflow, /node scripts\/check-download-stats-config.mjs/);
+  assert.match(workflow, /preflight_only:/);
   assert.match(workflow, /CLOUDFLARE_ANALYTICS_API_TOKEN/);
-  assert.match(
+  assert.match(workflow, /permission-pull-requests: write/);
+  assert.match(workflow, /branch: automation\/download-stats/);
+  assert.match(workflow, /add-paths: stats\/\*\*/);
+  assert.match(workflow, /--auto --squash --match-head-commit/);
+  assert.doesNotMatch(
     workflow,
-    /actions\/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510/,
+    /HEAD:main|wrangler pages deploy|secrets\.CLOUDFLARE_API_TOKEN/,
   );
-  assert.match(
-    workflow,
-    /client-id: \$\{\{ secrets\.LAPIS_REGISTRY_APP_CLIENT_ID \}\}/,
-  );
-  assert.doesNotMatch(workflow, /app-id:|LAPIS_REGISTRY_APP_ID/);
-  assert.match(workflow, /git push origin HEAD:main/);
-  assert.ok(productionLookup >= 0);
-  assert.ok(aggregation > productionLookup);
-  assert.ok(commit > aggregation);
-  assert.ok(guard > commit);
-  assert.ok(deploy > guard);
+  assert.match(publish, /fetch-depth: 0/);
+  assert.match(publish, /node scripts\/check-stats-deployment.mjs/);
+  assert.match(publish, /if: steps.boundary.outputs.deploy == 'true'/);
 });
 
 test("registry metadata signing is reviewable and separate from deployment", async () => {

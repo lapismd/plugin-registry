@@ -100,22 +100,23 @@ The scheduled workflow requires:
 - Repository variable `DOWNLOAD_STATS_AUTOMATION_APPROVED=true` only after the
   production smoke test and cutover approval.
 
-The `Publish download statistics` workflow runs at 04:17 UTC and supports
-manual dispatch. The GitHub App may receive protected-branch bypass only for
-this workflow's direct `stats/**` commit path. It must not receive a general
-branch-protection bypass.
+The **Publish download statistics** workflow runs daily at 04:17 UTC and supports
+manual dispatch. Run it with `preflight_only=true` to verify the same production
+SQL query and credentials before enabling writes. Missing settings fail with
+their names in the run summary. Set the approval variable explicitly to
+`false` to pause publication.
 
-The Pages project must continue using the repository's explicit Wrangler
-deployments rather than an independent Git-integration deploy-on-push. Otherwise
-a statistics commit could bypass the path guard before the workflow evaluates
-the production diff.
+The registry App needs repository contents and pull request write permissions.
+Each run reuses pending snapshots, queries missing eligible dates and validates
+the result. It opens or updates the ready-for-review
+`automation/download-stats` PR and requests auto-merge after required checks.
+An unchanged result creates no new commit. Branch protections remain enabled.
 
-Before querying, the workflow records the commit currently deployed to the
-production Pages project. After a successful aggregate is committed, the
-workflow compares that commit with `HEAD`. It deploys automatically only when
-every intervening path is under `stats/`. Any pending registry metadata, code,
-workflow, or site change causes a safe deployment skip; the snapshots remain
-committed for the next approved deployment.
+**Publish registry** is the sole Pages publisher. A stats-only push deploys
+only if the current canonical production revision is an ancestor and every
+changed path from that revision is under `stats/`. If the check cannot
+verify that boundary, the files stay on main for the next approved release.
+Keep independent Pages Git-integration deployments disabled.
 
 ## Recovery and audit
 
@@ -125,7 +126,9 @@ run commits nothing. The next successful run retries all missing days.
 
 Analytics Engine currently provides the short-term recovery window configured
 for the account; operations should treat three months as the maximum backfill
-window and investigate a missing day well before then. The immutable files are
+window and investigate a missing day well before then. Aggregation refuses to
+publish a missing day at or beyond the retention boundary. At initial recovery,
+choose the earliest fully retained UTC day with verified production coverage. The immutable files are
 the long-term record and can be audited or used to reproduce the summary:
 
 ```sh
