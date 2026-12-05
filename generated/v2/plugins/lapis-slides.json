@@ -16,37 +16,37 @@
         "dark": {
           "height": 1600,
           "mediaType": "image/webp",
-          "sha256": "34b3302a83f8d592538168492c6994cfaac8333a6cd4c964e7107203a9094e6d",
-          "size": 99464,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/1f7c091ad243670cfbe425763f36da2f5367d530/packages/slides/registry-assets/gallery/presentation.dark.webp",
-          "url": "https://registry.lapis.md/v2/assets/lapis-slides/34b3302a83f8d592538168492c6994cfaac8333a6cd4c964e7107203a9094e6d.webp",
+          "sha256": "8100840603588f607f3042bfff5a05c1a6aec8943dcd330ee0695acc57644ec7",
+          "size": 96148,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/slides/registry-assets/gallery/presentation.dark.webp",
+          "url": "https://registry.lapis.md/v2/assets/lapis-slides/8100840603588f607f3042bfff5a05c1a6aec8943dcd330ee0695acc57644ec7.webp",
           "width": 2400
         },
         "full": {
           "height": 1600,
           "mediaType": "image/webp",
-          "sha256": "de97d5b4553b9d6e720614691b1c32e2fe301d34ddb56c99fd3e043577be8c12",
-          "size": 99808,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/1f7c091ad243670cfbe425763f36da2f5367d530/packages/slides/registry-assets/gallery/presentation.full.webp",
-          "url": "https://registry.lapis.md/v2/assets/lapis-slides/de97d5b4553b9d6e720614691b1c32e2fe301d34ddb56c99fd3e043577be8c12.webp",
+          "sha256": "e11c41e6ec73adb93219fde8d0fe1f67bd0d2c6816b516313fdc1695ec91f635",
+          "size": 96372,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/slides/registry-assets/gallery/presentation.full.webp",
+          "url": "https://registry.lapis.md/v2/assets/lapis-slides/e11c41e6ec73adb93219fde8d0fe1f67bd0d2c6816b516313fdc1695ec91f635.webp",
           "width": 2400
         },
         "light": {
           "height": 1600,
           "mediaType": "image/webp",
-          "sha256": "38312b4b481f4170b0f6ad003a9d2067101028ed8012e88e13d4f5fc2ad6b8f9",
-          "size": 94508,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/1f7c091ad243670cfbe425763f36da2f5367d530/packages/slides/registry-assets/gallery/presentation.light.webp",
-          "url": "https://registry.lapis.md/v2/assets/lapis-slides/38312b4b481f4170b0f6ad003a9d2067101028ed8012e88e13d4f5fc2ad6b8f9.webp",
+          "sha256": "040be5223a4e75eb62710b1ac10112194578f5a11c71d01ce9c1f242fdf22485",
+          "size": 90396,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/slides/registry-assets/gallery/presentation.light.webp",
+          "url": "https://registry.lapis.md/v2/assets/lapis-slides/040be5223a4e75eb62710b1ac10112194578f5a11c71d01ce9c1f242fdf22485.webp",
           "width": 2400
         },
         "preview": {
           "height": 800,
           "mediaType": "image/webp",
-          "sha256": "729b4cf634509b3a4401bf28bb970494881ec81abe9048f11527fb4936752b5d",
-          "size": 44670,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/1f7c091ad243670cfbe425763f36da2f5367d530/packages/slides/registry-assets/gallery/presentation.preview.webp",
-          "url": "https://registry.lapis.md/v2/assets/lapis-slides/729b4cf634509b3a4401bf28bb970494881ec81abe9048f11527fb4936752b5d.webp",
+          "sha256": "cc917aa51517100271fb40c6e31cfaec2100fe0909aed1511f7fec62173cee9d",
+          "size": 43956,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/slides/registry-assets/gallery/presentation.preview.webp",
+          "url": "https://registry.lapis.md/v2/assets/lapis-slides/cc917aa51517100271fb40c6e31cfaec2100fe0909aed1511f7fec62173cee9d.webp",
           "width": 1200
         }
       }
@@ -73,37 +73,37 @@
         "dark": {
           "height": 1600,
           "mediaType": "image/webp",
-          "sha256": "dea36a9bcc9f5e84b77cc396baa347f2bf311392ef0479c79f5690385b01bbd6",
-          "size": 28046,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/1f7c091ad243670cfbe425763f36da2f5367d530/packages/slides/registry-assets/banner.dark.webp",
-          "url": "https://registry.lapis.md/v2/assets/lapis-slides/dea36a9bcc9f5e84b77cc396baa347f2bf311392ef0479c79f5690385b01bbd6.webp",
+          "sha256": "7ef06216996992618b528dd65383ca14fdf746c2c07da7fddc5a7b3dd4557323",
+          "size": 27868,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/slides/registry-assets/banner.dark.webp",
+          "url": "https://registry.lapis.md/v2/assets/lapis-slides/7ef06216996992618b528dd65383ca14fdf746c2c07da7fddc5a7b3dd4557323.webp",
           "width": 2400
         },
         "full": {
           "height": 1600,
           "mediaType": "image/webp",
-          "sha256": "8eab47d38a713deb0ca9a2b374605bb28d1d4561d550340649932b16443fd28a",
-          "size": 34386,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/1f7c091ad243670cfbe425763f36da2f5367d530/packages/slides/registry-assets/banner.full.webp",
-          "url": "https://registry.lapis.md/v2/assets/lapis-slides/8eab47d38a713deb0ca9a2b374605bb28d1d4561d550340649932b16443fd28a.webp",
+          "sha256": "0c1a76c34027c7391df13c6c116fc7a9cb772d1ded660f44d44c997f7f7efe98",
+          "size": 34568,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/slides/registry-assets/banner.full.webp",
+          "url": "https://registry.lapis.md/v2/assets/lapis-slides/0c1a76c34027c7391df13c6c116fc7a9cb772d1ded660f44d44c997f7f7efe98.webp",
           "width": 2400
         },
         "light": {
           "height": 1600,
           "mediaType": "image/webp",
-          "sha256": "68e5f5f5769f47dbf0e90f1be949e5e183e7e09d34d17b324f0d8cb0a3337ae5",
-          "size": 28196,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/1f7c091ad243670cfbe425763f36da2f5367d530/packages/slides/registry-assets/banner.light.webp",
-          "url": "https://registry.lapis.md/v2/assets/lapis-slides/68e5f5f5769f47dbf0e90f1be949e5e183e7e09d34d17b324f0d8cb0a3337ae5.webp",
+          "sha256": "c1e6ca6d2c81f2cbe2ed0f41f37c9e80c7f1dcd393425cd38e245714070f1e65",
+          "size": 28068,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/slides/registry-assets/banner.light.webp",
+          "url": "https://registry.lapis.md/v2/assets/lapis-slides/c1e6ca6d2c81f2cbe2ed0f41f37c9e80c7f1dcd393425cd38e245714070f1e65.webp",
           "width": 2400
         },
         "preview": {
           "height": 800,
           "mediaType": "image/webp",
-          "sha256": "9dce601493c4e2f3acca7a5d6a8c8e608ab029db91a4b20a26379ed21f8b490f",
-          "size": 19946,
-          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/1f7c091ad243670cfbe425763f36da2f5367d530/packages/slides/registry-assets/banner.preview.webp",
-          "url": "https://registry.lapis.md/v2/assets/lapis-slides/9dce601493c4e2f3acca7a5d6a8c8e608ab029db91a4b20a26379ed21f8b490f.webp",
+          "sha256": "c538cb5a5d9a22b6e35b8905ff75604cf33ff082efdc81defd2b8f2c9dff59f3",
+          "size": 19828,
+          "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/40d1ef8677bda42d3d7a66ed8cae51143059e09d/packages/slides/registry-assets/banner.preview.webp",
+          "url": "https://registry.lapis.md/v2/assets/lapis-slides/c538cb5a5d9a22b6e35b8905ff75604cf33ff082efdc81defd2b8f2c9dff59f3.webp",
           "width": 1200
         }
       }
@@ -120,7 +120,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "qZuAwiT+AFKfpxXUW3wJ6v7au6YC9LPv0RRRNo4QNwQ39SZ/+ASvOwxuyrYEpXe3NP7SZ/UXBpLqRbS6+qh0Cg=="
+      "sig": "rb+so+vKDJ+OSRzW3TsGGXlGoYYnyoQ00qKnjfpQwzEGZnXBE4bfdD1t7yld2pFXnTs8qFjMIR8fw+luBio2CA=="
     }
   ],
   "status": "active",
