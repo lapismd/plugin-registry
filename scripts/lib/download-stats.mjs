@@ -71,8 +71,8 @@ export function createAnalyticsQuery(date) {
   blob5 AS os,
   SUM(_sample_interval) AS count
 FROM ${downloadStatsDataset}
-WHERE timestamp >= '${formatUtcDate(start)} 00:00:00'
-  AND timestamp < '${formatUtcDate(end)} 00:00:00'
+WHERE timestamp >= toDateTime('${formatUtcDate(start)} 00:00:00')
+  AND timestamp < toDateTime('${formatUtcDate(end)} 00:00:00')
 GROUP BY blob1, blob2, blob3, blob4, blob5
 ORDER BY pluginId, version, action, platform, os
 FORMAT JSON`;
@@ -275,6 +275,18 @@ export async function aggregateDownloadStats({
     today,
     existingDates: existing.map((snapshot) => snapshot.date),
   });
+  // Analytics Engine retains three months. The boundary day may be partial.
+  const cutoff = parseUtcDate(today, "today");
+  const day = cutoff.getUTCDate();
+  cutoff.setUTCDate(1);
+  cutoff.setUTCMonth(cutoff.getUTCMonth() - 2);
+  cutoff.setUTCDate(0);
+  cutoff.setUTCDate(Math.min(day, cutoff.getUTCDate()));
+  if (missingDates.length && missingDates[0] <= formatUtcDate(cutoff)) {
+    throw new Error(
+      `Missing UTC day ${missingDates[0]} is outside complete Analytics Engine retention. Restore its verified snapshot before publishing.`,
+    );
+  }
   if (missingDates.length === 0) {
     const existingSummary = await readJsonIfExists(
       path.join(statsDirectory, "summary.json"),

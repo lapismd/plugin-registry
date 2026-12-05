@@ -13,6 +13,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: registry-production-publication
+  queue: max
+
 jobs:
   publish:
     if: >-
@@ -23,6 +27,9 @@ jobs:
     environment: registry-production
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
 
       - uses: pnpm/action-setup@v6
         with:
@@ -51,7 +58,16 @@ jobs:
           pnpm test &&
           pnpm check:format
 
+      - name: Check statistics deployment boundary
+        id: boundary
+        run: node scripts/check-stats-deployment.mjs
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+
       - name: Deploy site and registry to Cloudflare Pages
+        if: steps.boundary.outputs.deploy == 'true'
         run: >-
           pnpm exec wrangler pages deploy dist
           --project-name=lapis-plugin-registry

@@ -4,8 +4,14 @@ on:
   schedule:
     - cron: "17 4 * * *"
   workflow_dispatch:
+    inputs:
+      preflight_only:
+        description: Verify the production analytics query without publishing
+        type: boolean
+        default: false
 
-permissions: {}
+permissions:
+  contents: read
 
 concurrency:
   group: plugin-download-statistics
@@ -13,11 +19,72 @@ concurrency:
 
 jobs:
   aggregate:
-    if: vars.DOWNLOAD_STATS_AUTOMATION_APPROVED == 'true'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check configuration
+        id: config
+        run: node scripts/check-download-stats-config.mjs
+        env:
+          PREFLIGHT_ONLY: ${{ inputs.preflight_only }}
+          DOWNLOAD_STATS_AUTOMATION_APPROVED: ${{ vars.DOWNLOAD_STATS_AUTOMATION_APPROVED }}
+          DOWNLOAD_STATS_CUTOVER_DATE: ${{ vars.DOWNLOAD_STATS_CUTOVER_DATE }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+          CLOUDFLARE_ANALYTICS_API_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_API_TOKEN != '' }}
+          LAPIS_REGISTRY_APP_CLIENT_ID: ${{ secrets.LAPIS_REGISTRY_APP_CLIENT_ID != '' }}
+          LAPIS_REGISTRY_APP_PRIVATE_KEY: ${{ secrets.LAPIS_REGISTRY_APP_PRIVATE_KEY != '' }}
+
+      - uses: pnpm/action-setup@v6
+        if: steps.config.outputs.mode != 'paused'
+        with:
+          version: 10.32.1
+
+      - uses: actions/setup-node@v7
+        if: steps.config.outputs.mode != 'paused'
+        with:
+          node-version: "24"
+          cache: pnpm
+
+      - name: Install dependencies
+        if: steps.config.outputs.mode != 'paused'
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify analytics access
+        if: steps.config.outputs.mode == 'preflight'
+        run: |
+          node --input-type=module <<'JS'
+          import { addUtcDays, buildDailySnapshot, downloadStatsDelayDays, formatUtcDate, queryDownloadDay } from "./scripts/lib/download-stats.mjs";
+          const now = new Date();
+          const date = formatUtcDate(addUtcDays(now, -downloadStatsDelayDays));
+          const rows = await queryDownloadDay({ date, accountId: process.env.CLOUDFLARE_ACCOUNT_ID, apiToken: process.env.CLOUDFLARE_ANALYTICS_API_TOKEN });
+          buildDailySnapshot({ date, rows, generatedAt: now.toISOString() });
+          console.log(`Verified ${date}: ${rows.length} aggregate groups.`);
+          JS
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_ANALYTICS_API_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_API_TOKEN }}
+
+      - name: Reuse pending immutable snapshots
+        if: steps.config.outputs.mode == 'publish'
+        run: node scripts/reuse-pending-download-stats.mjs
+
+      - name: Aggregate and validate missing UTC days
+        if: steps.config.outputs.mode == 'publish'
+        run: pnpm stats:aggregate && pnpm stats:validate
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_ANALYTICS_API_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_API_TOKEN }}
+          DOWNLOAD_STATS_CUTOVER_DATE: ${{ vars.DOWNLOAD_STATS_CUTOVER_DATE }}
+
       - name: Create registry GitHub App token
+        if: steps.config.outputs.mode == 'publish'
         id: registry-app
         uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3
         with:
@@ -26,77 +93,26 @@ jobs:
           owner: lapismd
           repositories: plugin-registry
           permission-contents: write
+          permission-pull-requests: write
 
-      - uses: actions/checkout@v7
+      - name: Create or update statistics pull request
+        if: steps.config.outputs.mode == 'publish'
+        id: pr
+        uses: peter-evans/create-pull-request@v8
         with:
-          ref: main
-          fetch-depth: 0
           token: ${{ steps.registry-app.outputs.token }}
+          base: main
+          branch: automation/download-stats
+          delete-branch: true
+          add-paths: stats/**
+          commit-message: "chore(stats): publish download snapshots"
+          title: Publish registry download statistics
+          body: Updates immutable UTC snapshots and their derived summary from Cloudflare Analytics Engine.
 
-      - uses: pnpm/action-setup@v6
-        with:
-          version: 10.32.1
-
-      - uses: actions/setup-node@v7
-        with:
-          node-version: "24"
-          cache: pnpm
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Read deployed production commit
-        id: production
-        run: node scripts/read-production-deployment.mjs
+      - name: Merge after required checks
+        if: steps.pr.outputs.pull-request-number != ''
+        run: gh pr merge "$PR" --auto --squash --match-head-commit "$HEAD_SHA"
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-
-      - name: Aggregate missing immutable UTC days
-        run: pnpm stats:aggregate
-        env:
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_ANALYTICS_API_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_API_TOKEN }}
-          DOWNLOAD_STATS_CUTOVER_DATE: ${{ vars.DOWNLOAD_STATS_CUTOVER_DATE }}
-
-      - name: Validate generated statistics
-        run: pnpm stats:validate && node --test scripts/__tests__/download-stats.test.mjs scripts/__tests__/production-deployment.test.mjs
-
-      - name: Commit immutable snapshots
-        id: commit
-        shell: bash
-        run: |
-          git add -- stats
-          if git diff --cached --quiet; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          git config user.name "lapis-registry[bot]"
-          git config user.email "lapis-registry[bot]@users.noreply.github.com"
-          git commit -m "chore(stats): publish download snapshots"
-          git push origin HEAD:main
-          echo "changed=true" >> "$GITHUB_OUTPUT"
-
-      - name: Check automatic deployment boundary
-        if: steps.commit.outputs.changed == 'true'
-        id: deployment
-        run: node scripts/check-stats-deployment.mjs
-        env:
-          DEPLOYED_PRODUCTION_COMMIT: ${{ steps.production.outputs.deployed_commit }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-
-      - name: Build static registry with statistics
-        if: steps.deployment.outputs.deploy == 'true'
-        run: pnpm site:build
-
-      - name: Deploy statistics-only update
-        if: steps.deployment.outputs.deploy == 'true'
-        run: >-
-          pnpm exec wrangler pages deploy dist
-          --project-name=lapis-plugin-registry
-          --branch=main
-          --commit-hash="$(git rev-parse HEAD)"
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GH_TOKEN: ${{ steps.registry-app.outputs.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+          HEAD_SHA: ${{ steps.pr.outputs.pull-request-head-sha }}
