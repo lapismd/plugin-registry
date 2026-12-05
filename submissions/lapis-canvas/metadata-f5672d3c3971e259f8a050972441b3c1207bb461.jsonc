@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_metadata",
+  "client_payload": {
+    "package_name": "@lapis-notes/canvas",
+    "plugin_id": "lapis-canvas",
+    "repository": "lapismd/lapis-plugins",
+    "source_commit": "f5672d3c3971e259f8a050972441b3c1207bb461",
+  },
+}
