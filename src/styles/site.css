@@ -1406,7 +1406,7 @@ html.has-gallery-dialog {
 
 .plugin-detail-hero--with-banner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(360px, 520px);
+  grid-template-columns: minmax(0, 1fr) min(45%, 520px);
   gap: 48px;
   align-items: center;
 }
@@ -1477,6 +1477,10 @@ html.has-gallery-dialog {
 
 .author-avatar__fallback[hidden] {
   display: none;
+}
+
+.hero-meta {
+  column-gap: 16px;
 }
 
 .hero-author {
@@ -2866,10 +2870,11 @@ a.plugin-author-card__name:hover {
 .hero-download-summary {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 4px;
   border-radius: 6px;
   color: var(--lapis-ink-muted);
   font-size: 14px;
+  line-height: 20px;
   white-space: nowrap;
 }
 .hero-download-summary:hover {
