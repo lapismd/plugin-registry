@@ -104,11 +104,19 @@ test("download counts render from a current static summary across details and li
   );
   await page.goto(pluginPath);
   const detail = page.getByRole("region", { name: "Download statistics" });
-  await expect(detail.locator("[data-download-30d]")).toHaveText("~1.3K");
-  await expect(detail.locator("[data-download-lifetime]")).toHaveText("~1.3K");
-  await expect(detail.locator("[data-download-tracked-since]")).toHaveText(
-    `Tracked downloads since ${date}. Approximate redirect requests.`,
-  );
+  await expect(detail.getByRole("term")).toHaveText([
+    "Last 30 days",
+    "Lifetime",
+  ]);
+  await expect(detail.getByRole("definition")).toHaveText([
+    "1.3K downloads",
+    "1.3K downloads",
+  ]);
+  await expect(
+    detail.getByRole("definition").locator("svg[aria-hidden=true]"),
+  ).toHaveCount(2);
+  await expect(detail.locator("time")).toHaveAttribute("datetime", date);
+  await expect(detail).toContainText("Approximate redirect requests since");
   const summaryButton = page.locator("[data-download-summary]");
   await expect(summaryButton).toBeVisible();
   await expect(summaryButton).toHaveText("1.3K downloads");

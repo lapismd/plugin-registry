@@ -66,14 +66,19 @@ test("hydrates list and detail surfaces without changing ordering", () => {
 
   assert.equal(count.textContent, " · ~35 downloads (30d)");
   assert.equal(count.hidden, false);
-  assert.equal(lifetime.textContent, "~1.3K");
-  assert.equal(recent.textContent, "~35");
-  assert.equal(
-    note.textContent,
-    "Tracked downloads since 2026-01-01. Approximate redirect requests.",
-  );
+  assert.equal(lifetime.textContent, "1.3K downloads");
+  assert.equal(recent.textContent, "35 downloads");
+  assert.equal(note.dateTime, "2026-01-01");
+  assert.equal(note.textContent, "Jan 1, 2026");
   assert.equal(values.hidden, false);
   assert.equal(detail.hidden, false);
+
+  const summary = validSummary();
+  summary.periods.lifetime.plugins["lapis-docs"].total = 1;
+  summary.periods["30d"].plugins["lapis-docs"].total = 0;
+  hydrateDownloadStats(root, summary);
+  assert.equal(lifetime.textContent, "1 download");
+  assert.equal(recent.textContent, "0 downloads");
 });
 
 test("popular plugin hydration keeps its fallback and ranks usable statistics", () => {
