@@ -90,7 +90,7 @@ export function hydrateDownloadStats(root, summary) {
     const stats = statsForPlugin(summary, element.dataset.pluginId);
     const label = element.querySelector("[data-download-summary-label]");
     if (!stats || !label) continue;
-    label.textContent = `~${stats.lifetimeLabel} ${stats.lifetime === 1 ? "download" : "downloads"}`;
+    label.textContent = `${stats.lifetimeLabel} ${stats.lifetime === 1 ? "download" : "downloads"}`;
     element.title = `Approximate tracked downloads since ${summary.trackedSince}`;
     element.hidden = false;
   }

@@ -49,10 +49,11 @@ The website wording is deliberately explicit: `Tracked downloads since
 <cutover date>. Approximate redirect requests.` The count is hidden when the
 summary is missing, malformed, more than five UTC days behind, or unavailable.
 
-Plugin cards and directory rows show the trailing 30-day count. Plugin detail
-pages show both trailing 30-day and lifetime totals, with the tracking start date
-and metric description. Missing data displays `Statistics unavailable` on the
-detail page and hides card counts. The site never substitutes invented totals.
+Homepage rows show the plugin description. The Popular list uses download statistics
+for ranking. Directory rows show the trailing 30-day count. On plugin detail pages,
+a cloud-download icon and compact lifetime count appear beside the author. The
+count links to the 30-day and lifetime totals, tracking start date and metric
+description. Download counts stay hidden when the summary is unavailable.
 
 ## Static records
 

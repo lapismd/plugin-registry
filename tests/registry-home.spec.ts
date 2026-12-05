@@ -52,6 +52,8 @@ test("homepage matches the reference discovery layout and Lapis Notes wordmark",
     "/plugins/?sort=updated",
   );
 
+  await expect(discovery.locator("[data-download-count]")).toHaveCount(0);
+
   const firstPlugin = discovery.locator(".dense-plugin-row").first();
   expect(
     await firstPlugin.evaluate((node) => {

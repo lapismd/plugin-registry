@@ -111,7 +111,8 @@ test("download counts render from a current static summary across details and li
   );
   const summaryButton = page.locator("[data-download-summary]");
   await expect(summaryButton).toBeVisible();
-  await expect(summaryButton).toHaveText("~1.3K downloads");
+  await expect(summaryButton).toHaveText("1.3K downloads");
+  await expect(summaryButton.locator("svg")).toHaveCSS("width", "16px");
   await expect(summaryButton).toHaveAttribute(
     "href",
     "#plugin-download-statistics",
