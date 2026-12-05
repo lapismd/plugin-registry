@@ -59,7 +59,7 @@ function displayMedia(item: RegistryMediaV2): PluginMediaItem {
     },
   };
 }
-function displayAppearance(
+export function displayAppearance(
   appearance: RegistryCatalogV2Detail["appearance"],
 ): PluginAppearance | undefined {
   return appearance
@@ -69,7 +69,7 @@ function displayAppearance(
         ...(appearance.logo
           ? {
               logo: {
-                ...resolveRegistryMedia(appearance.logo),
+                ...resolveRegistryMedia(appearance.logo, "dark"),
                 alt: appearance.logo.alt,
               },
             }
