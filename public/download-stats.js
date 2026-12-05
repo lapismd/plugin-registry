@@ -57,6 +57,15 @@ export function statsForPlugin(summary, pluginId) {
   return { lifetime, recent, lifetimeLabel, recentLabel };
 }
 
+function downloadLabel(count, compact) {
+  return `${compact} ${count === 1 ? "download" : "downloads"}`;
+}
+
+const trackingDate = new Intl.DateTimeFormat("en-US", {
+  dateStyle: "medium",
+  timeZone: "UTC",
+});
+
 export function hydrateDownloadStats(root, summary) {
   for (const element of root.querySelectorAll(
     "[data-download-count][data-plugin-id]",
@@ -77,9 +86,10 @@ export function hydrateDownloadStats(root, summary) {
     const note = element.querySelector("[data-download-tracked-since]");
     const values = element.querySelector("[data-download-stats-values]");
     if (!lifetime || !recent || !note || !values) continue;
-    lifetime.textContent = `~${stats.lifetimeLabel}`;
-    recent.textContent = `~${stats.recentLabel}`;
-    note.textContent = `Tracked downloads since ${summary.trackedSince}. Approximate redirect requests.`;
+    lifetime.textContent = downloadLabel(stats.lifetime, stats.lifetimeLabel);
+    recent.textContent = downloadLabel(stats.recent, stats.recentLabel);
+    note.dateTime = summary.trackedSince;
+    note.textContent = trackingDate.format(new Date(summary.trackedSince));
     values.hidden = false;
     element.hidden = false;
   }
@@ -90,7 +100,7 @@ export function hydrateDownloadStats(root, summary) {
     const stats = statsForPlugin(summary, element.dataset.pluginId);
     const label = element.querySelector("[data-download-summary-label]");
     if (!stats || !label) continue;
-    label.textContent = `${stats.lifetimeLabel} ${stats.lifetime === 1 ? "download" : "downloads"}`;
+    label.textContent = downloadLabel(stats.lifetime, stats.lifetimeLabel);
     element.title = `Approximate tracked downloads since ${summary.trackedSince}`;
     element.hidden = false;
   }

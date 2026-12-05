@@ -52,8 +52,9 @@ summary is missing, malformed, more than five UTC days behind, or unavailable.
 Homepage rows show the plugin description. The Popular list uses download statistics
 for ranking. Directory rows show the trailing 30-day count. On plugin detail pages,
 a cloud-download icon and compact lifetime count appear beside the author. The
-count links to the 30-day and lifetime totals, tracking start date and metric
-description. Download counts stay hidden when the summary is unavailable.
+count links to a Downloads card. Its Last 30 days and Lifetime rows use the same
+compact count format. A note gives the tracking start date and explains that the
+counts are approximate redirect requests. Download counts stay hidden when the summary is unavailable.
 
 ## Static records
 

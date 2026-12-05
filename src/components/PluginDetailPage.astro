@@ -560,7 +560,19 @@ const formatReleaseDate = (value: string) => dateFormatter.format(new Date(value
 
           <section class="detail-sidebar-section" id="plugin-download-statistics" data-download-detail data-plugin-id={plugin.id} aria-label="Download statistics" hidden>
             <h2 class="detail-section-heading">Downloads</h2>
-            <div data-download-stats-values hidden><p><span data-download-30d></span> downloads (30 days)</p><p><span data-download-lifetime></span> tracked downloads</p><p data-download-tracked-since></p></div>
+            <div class="download-stats-card" data-download-stats-values hidden>
+              <dl>
+                <div>
+                  <dt>Last 30 days</dt>
+                  <dd><CloudDownload size={16} aria-hidden="true" /><span data-download-30d></span></dd>
+                </div>
+                <div>
+                  <dt>Lifetime</dt>
+                  <dd><CloudDownload size={16} aria-hidden="true" /><span data-download-lifetime></span></dd>
+                </div>
+              </dl>
+              <p>Approximate redirect requests since <time data-download-tracked-since></time>.</p>
+            </div>
           </section>
           <section class="detail-sidebar-section" aria-labelledby="plugin-about-heading">
             <h2 class="detail-section-heading" id="plugin-about-heading">About</h2>
