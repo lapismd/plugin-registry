@@ -243,7 +243,7 @@
               "mediaType": "image/png",
               "sha256": "11bc2ff6f564309faf32d2326882d2589bd66c894ca2f8122c1756ce902ce299",
               "size": 59804,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/history/registry-assets/icon-dark.png",
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/d37ebc4bc0ce69f26c27fa2567990292da7503f1/packages/history/registry-assets/icon-dark.png",
               "url": "https://registry.lapis.md/v2/assets/history/11bc2ff6f564309faf32d2326882d2589bd66c894ca2f8122c1756ce902ce299.png",
               "width": 256
             },
@@ -252,7 +252,7 @@
               "mediaType": "image/png",
               "sha256": "48285b8bbdeab55d8924cb196151b5e0af60935b4abf56282fc83a372be9abc6",
               "size": 59309,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/f5672d3c3971e259f8a050972441b3c1207bb461/packages/history/registry-assets/icon-light.png",
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugins/d37ebc4bc0ce69f26c27fa2567990292da7503f1/packages/history/registry-assets/icon-light.png",
               "url": "https://registry.lapis.md/v2/assets/history/48285b8bbdeab55d8924cb196151b5e0af60935b4abf56282fc83a372be9abc6.png",
               "width": 256
             }
@@ -275,10 +275,10 @@
       "detail": "plugins/history.json",
       "id": "history",
       "latestRelease": {
-        "bundleSize": 190857,
-        "releasedAt": "2026-11-16T00:22:45.000Z"
+        "bundleSize": 191377,
+        "releasedAt": "2026-12-05T15:23:19.000Z"
       },
-      "latestVersion": "0.5.1",
+      "latestVersion": "0.5.2",
       "links": {},
       "minAppVersion": "0.1.0",
       "name": "History",
@@ -1239,7 +1239,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "sPsosUHWP5l7D2/jDkOEF8GdSzCpijCJSDJxhdN7HQtQqSoqj4cHSjsi0Pj2uT2zYNTq7DlilMTyktN0MFBlDg=="
+      "sig": "ti/Nz3GrJSmoAET9RgizfgZIPXjC+BiftAZa0JS/khhKOVbmlNndeB0hHST5Z/OUD3Iy2y6BQEpb+peT7fVuDQ=="
     }
   ]
 }
