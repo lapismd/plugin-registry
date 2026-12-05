@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_metadata",
+  "client_payload": {
+    "package_name": "@lapis-notes/lapis-plugin-tasks",
+    "plugin_id": "tasks",
+    "repository": "lapismd/lapis-plugin-tasks",
+    "source_commit": "208a0295417768b043b5d2858043435bbf3923e2",
+  },
+}
