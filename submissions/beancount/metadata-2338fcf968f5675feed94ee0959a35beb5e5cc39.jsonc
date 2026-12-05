@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_metadata",
+  "client_payload": {
+    "package_name": "@lapis-notes/lapis-plugin-beancount",
+    "plugin_id": "beancount",
+    "repository": "lapismd/lapis-plugin-beancount",
+    "source_commit": "2338fcf968f5675feed94ee0959a35beb5e5cc39",
+  },
+}
