@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_metadata",
+  "client_payload": {
+    "package_name": "@lapis-notes/csv",
+    "plugin_id": "lapis-csv",
+    "repository": "lapismd/lapis-plugins",
+    "source_commit": "40d1ef8677bda42d3d7a66ed8cae51143059e09d",
+  },
+}
