@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_release",
+  "client_payload": {
+    "asset_name": "lapis-comments-0.2.0.lapis-plugin",
+    "package_name": "@lapis-notes/comments",
+    "plugin_id": "lapis-comments",
+    "release_tag": "comments@0.2.0",
+    "repository": "lapismd/lapis-plugins",
+    "source_commit": "daf499ab18ee20d0cdaad95c534e5082f4535dbb",
+    "version": "0.2.0",
+  },
+}
