@@ -233,6 +233,68 @@
     },
     {
       "appearance": {
+        "accent": "#087BFA",
+        "icon": "network",
+        "logo": {
+          "alt": "Address book with a circled portrait and blue index tab",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "15ae51ac773dc9b91547f595bd649f419aa673c55daf0bf5dc743fbbfe08f10a",
+              "size": 16348,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-contacts/6527b3988717a41ec559c138e3533614f2b77820/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/contacts/15ae51ac773dc9b91547f595bd649f419aa673c55daf0bf5dc743fbbfe08f10a.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "80fc0175d56fb002231f701d77536195b96e5d1ea83f0e805f0b5fda49911a95",
+              "size": 18214,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-contacts/6527b3988717a41ec559c138e3533614f2b77820/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/contacts/80fc0175d56fb002231f701d77536195b96e5d1ea83f0e805f0b5fda49911a95.png",
+              "width": 256
+            }
+          }
+        }
+      },
+      "author": "Lapis Notes",
+      "authorUrl": "https://github.com/lapismd",
+      "badges": [
+        "official",
+        "verified"
+      ],
+      "categories": [
+        "productivity"
+      ],
+      "channel": "official",
+      "contributes": {},
+      "description": "Markdown-first contact directory and follow-ups.",
+      "detail": "plugins/contacts.json",
+      "id": "contacts",
+      "latestRelease": {
+        "bundleSize": 3212930,
+        "releasedAt": "2026-12-07T02:16:48.000Z"
+      },
+      "latestVersion": "0.1.2",
+      "links": {},
+      "minAppVersion": "0.0.1",
+      "name": "Contacts",
+      "owner": {
+        "name": "Lapis Notes",
+        "url": "https://github.com/lapismd/lapis-plugin-contacts",
+        "verified": true
+      },
+      "platforms": [
+        "web",
+        "desktop"
+      ],
+      "schemaVersion": 2,
+      "status": "active"
+    },
+    {
+      "appearance": {
         "accent": "#6366F1",
         "icon": "history",
         "logo": {
@@ -1278,7 +1340,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "ddwgQkOyrlVzVyKVkynFoEWvoJ3mL7PH7nh222xweWXlHPHXsa5039y3R3KLaffup5OXIXNpG7uU+XrbiQ/sDQ=="
+      "sig": "33I+yYjfamM6ZftqwrhYdpZapDkoqwnZUKhGZlZOHL/l4Z8iJ1P89fXekFScDmPEBKM97eS6F4PIA1bo43epDQ=="
     }
   ]
 }
