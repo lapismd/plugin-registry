@@ -359,6 +359,45 @@
     {
       "appearance": {
         "accent": "#06B6D4",
+        "icon": "file-text"
+      },
+      "author": "Lapis Notes",
+      "authorUrl": "https://app.lapis.md/",
+      "badges": [
+        "official",
+        "verified"
+      ],
+      "categories": [
+        "writing"
+      ],
+      "channel": "official",
+      "contributes": {},
+      "description": "Review mode with threaded comments for any Markdown note",
+      "detail": "plugins/lapis-comments.json",
+      "id": "lapis-comments",
+      "latestRelease": {
+        "bundleSize": 3087182,
+        "releasedAt": "2026-12-06T23:53:09.000Z"
+      },
+      "latestVersion": "0.2.0",
+      "links": {},
+      "minAppVersion": "0.1.0",
+      "name": "Comments",
+      "owner": {
+        "name": "Lapis Notes",
+        "url": "https://github.com/lapismd/lapis-plugins",
+        "verified": true
+      },
+      "platforms": [
+        "web",
+        "desktop"
+      ],
+      "schemaVersion": 2,
+      "status": "active"
+    },
+    {
+      "appearance": {
+        "accent": "#06B6D4",
         "icon": "table-2",
         "logo": {
           "alt": "File with a spreadsheet grid and comma",
@@ -1239,7 +1278,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "ti/Nz3GrJSmoAET9RgizfgZIPXjC+BiftAZa0JS/khhKOVbmlNndeB0hHST5Z/OUD3Iy2y6BQEpb+peT7fVuDQ=="
+      "sig": "ddwgQkOyrlVzVyKVkynFoEWvoJ3mL7PH7nh222xweWXlHPHXsa5039y3R3KLaffup5OXIXNpG7uU+XrbiQ/sDQ=="
     }
   ]
 }
