@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_release",
+  "client_payload": {
+    "asset_name": "contacts-0.1.2.lapis-plugin",
+    "package_name": "@lapis-notes/lapis-plugin-contacts",
+    "plugin_id": "contacts",
+    "release_tag": "@lapis-notes/lapis-plugin-contacts@0.1.2",
+    "repository": "lapismd/lapis-plugin-contacts",
+    "source_commit": "6527b3988717a41ec559c138e3533614f2b77820",
+    "version": "0.1.2",
+  },
+}
