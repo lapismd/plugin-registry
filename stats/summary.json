@@ -1,43 +1,43 @@
 {
   "dataset": "lapis_plugin_downloads_v1",
-  "generatedAt": "2026-12-06T13:22:33.743Z",
+  "generatedAt": "2026-12-08T15:26:43.697Z",
   "metric": "approximate_redirect_requests",
   "periods": {
     "30d": {
       "actions": {
-        "download": 1302,
-        "unknown": 874
+        "download": 1262,
+        "unknown": 918
       },
-      "from": "2026-11-05",
+      "from": "2026-11-07",
       "os": {
-        "unknown": 2176
+        "unknown": 2180
       },
       "platforms": {
-        "unknown": 874,
-        "web": 1302
+        "unknown": 918,
+        "web": 1262
       },
       "plugins": {
         "ai": {
-          "total": 17,
+          "total": 14,
           "versions": {
             "0.1.12": 1,
             "0.1.13": 1,
             "0.1.15": 1,
-            "0.1.2": 3,
-            "0.1.5": 3,
-            "0.1.6": 3,
+            "0.1.2": 2,
+            "0.1.5": 2,
+            "0.1.6": 2,
             "0.1.7": 2,
             "0.1.8": 3
           }
         },
         "bases": {
-          "total": 134,
+          "total": 130,
           "versions": {
-            "0.1.2": 9,
-            "0.1.3": 10,
-            "0.1.4": 10,
-            "0.2.0": 11,
-            "0.2.1": 10,
+            "0.1.2": 8,
+            "0.1.3": 9,
+            "0.1.4": 9,
+            "0.2.0": 9,
+            "0.2.1": 11,
             "0.3.0": 14,
             "0.3.3": 8,
             "0.3.4": 12,
@@ -49,13 +49,13 @@
           }
         },
         "beancount": {
-          "total": 4,
+          "total": 7,
           "versions": {
-            "0.1.3": 4
+            "0.1.3": 7
           }
         },
         "bookmarks": {
-          "total": 101,
+          "total": 98,
           "versions": {
             "0.1.10": 8,
             "0.1.11": 8,
@@ -63,19 +63,19 @@
             "0.1.13": 7,
             "0.1.14": 5,
             "0.1.15": 15,
-            "0.1.2": 9,
-            "0.1.3": 10,
-            "0.1.4": 10,
+            "0.1.2": 8,
+            "0.1.3": 9,
+            "0.1.4": 9,
             "0.1.5": 10,
             "0.1.6": 11
           }
         },
         "history": {
-          "total": 115,
+          "total": 113,
           "versions": {
-            "0.1.2": 9,
-            "0.1.4": 10,
-            "0.2.0": 10,
+            "0.1.2": 8,
+            "0.1.4": 9,
+            "0.2.0": 9,
             "0.2.2": 9,
             "0.2.3": 11,
             "0.2.4": 7,
@@ -85,13 +85,14 @@
             "0.3.2": 8,
             "0.4.0": 8,
             "0.5.0": 7,
-            "0.5.1": 12
+            "0.5.1": 12,
+            "0.5.2": 1
           }
         },
         "lapis-canvas": {
-          "total": 95,
+          "total": 94,
           "versions": {
-            "0.2.0": 11,
+            "0.2.0": 10,
             "0.2.1": 9,
             "0.2.2": 11,
             "0.3.2": 8,
@@ -105,9 +106,9 @@
           }
         },
         "lapis-csv": {
-          "total": 83,
+          "total": 81,
           "versions": {
-            "0.2.0": 11,
+            "0.2.0": 9,
             "0.2.1": 10,
             "0.2.10": 8,
             "0.2.11": 5,
@@ -119,16 +120,16 @@
           }
         },
         "lapis-docx": {
-          "total": 49,
+          "total": 48,
           "versions": {
-            "0.2.0": 11,
+            "0.2.0": 10,
             "0.2.1": 13,
             "0.2.2": 9,
             "0.2.3": 16
           }
         },
         "lapis-graph": {
-          "total": 112,
+          "total": 108,
           "versions": {
             "0.1.10": 8,
             "0.1.11": 9,
@@ -136,70 +137,70 @@
             "0.1.13": 8,
             "0.1.14": 6,
             "0.1.15": 13,
-            "0.1.2": 8,
-            "0.1.3": 10,
-            "0.1.4": 9,
+            "0.1.2": 7,
+            "0.1.3": 9,
+            "0.1.4": 8,
             "0.1.5": 10,
             "0.1.6": 11,
-            "2026.6.6": 12
-          }
-        },
-        "lapis-markdown-lint": {
-          "total": 69,
-          "versions": {
-            "0.1.1": 9,
-            "0.1.2": 10,
-            "0.1.3": 13,
-            "0.1.4": 12,
-            "0.1.5": 14,
             "2026.6.6": 11
           }
         },
-        "lapis-notebook": {
-          "total": 20,
+        "lapis-markdown-lint": {
+          "total": 65,
           "versions": {
-            "0.2.2": 20
+            "0.1.1": 8,
+            "0.1.2": 9,
+            "0.1.3": 12,
+            "0.1.4": 12,
+            "0.1.5": 14,
+            "2026.6.6": 10
+          }
+        },
+        "lapis-notebook": {
+          "total": 18,
+          "versions": {
+            "0.2.2": 18
           }
         },
         "lapis-pdf": {
-          "total": 46,
+          "total": 44,
           "versions": {
-            "0.2.0": 11,
+            "0.2.0": 9,
             "0.2.1": 12,
             "0.2.2": 9,
             "0.2.3": 14
           }
         },
         "lapis-slides": {
-          "total": 54,
+          "total": 52,
           "versions": {
-            "0.1.0": 11,
-            "0.1.1": 10,
+            "0.1.0": 10,
+            "0.1.1": 9,
             "0.1.2": 12,
             "0.1.3": 9,
             "0.1.4": 12
           }
         },
         "lapis-source-editor": {
-          "total": 97,
+          "total": 95,
           "versions": {
-            "0.1.1": 10,
-            "0.1.10": 8,
+            "0.1.1": 8,
+            "0.1.10": 9,
             "0.1.11": 8,
-            "0.1.12": 7,
+            "0.1.12": 8,
             "0.1.13": 6,
             "0.1.14": 10,
-            "0.1.2": 11,
-            "0.1.3": 10,
+            "0.1.2": 10,
+            "0.1.3": 9,
             "0.1.4": 9,
             "0.1.5": 10,
             "0.1.9": 8
           }
         },
         "lapis-transcripts": {
-          "total": 85,
+          "total": 83,
           "versions": {
-            "0.2.0": 11,
+            "0.2.0": 9,
             "0.2.1": 9,
             "0.2.10": 6,
             "0.2.11": 14,
@@ -211,23 +212,23 @@
           }
         },
         "markdown": {
-          "total": 104,
+          "total": 102,
           "versions": {
-            "0.1.3": 10,
-            "0.1.6": 10,
-            "0.2.0": 11,
-            "0.2.1": 11,
+            "0.1.3": 9,
+            "0.1.6": 9,
+            "0.2.0": 10,
+            "0.2.1": 10,
             "0.2.2": 10,
             "0.2.3": 10,
             "0.2.6": 8,
             "0.2.7": 7,
             "0.3.1": 8,
             "0.3.2": 7,
-            "0.3.3": 12
+            "0.3.3": 14
           }
         },
         "search": {
-          "total": 92,
+          "total": 89,
           "versions": {
             "0.1.10": 8,
             "0.1.11": 7,
@@ -235,27 +236,27 @@
             "0.1.13": 7,
             "0.1.14": 6,
             "0.1.15": 8,
-            "0.1.2": 9,
-            "0.1.3": 10,
-            "0.1.4": 10,
+            "0.1.2": 8,
+            "0.1.3": 9,
+            "0.1.4": 9,
             "0.1.5": 9,
             "0.1.6": 10
           }
         },
         "spellcheck": {
-          "total": 57,
+          "total": 54,
           "versions": {
-            "0.1.1": 9,
-            "0.1.3": 10,
-            "0.1.4": 13,
+            "0.1.1": 8,
+            "0.1.3": 9,
+            "0.1.4": 12,
             "0.1.5": 12,
             "0.1.6": 13
           }
         },
         "tasks": {
-          "total": 81,
+          "total": 80,
           "versions": {
-            "0.1.2": 14,
+            "0.1.2": 12,
             "0.1.3": 8,
             "0.1.4": 8,
             "0.1.5": 7,
@@ -263,36 +264,36 @@
             "0.2.1": 8,
             "0.2.2": 7,
             "0.3.0": 6,
-            "0.4.0": 15
+            "0.4.0": 16
           }
         },
         "wordcount": {
-          "total": 761,
+          "total": 805,
           "versions": {
-            "0.1.1": 9,
-            "0.1.2": 14,
-            "0.1.3": 137,
+            "0.1.1": 8,
+            "0.1.2": 13,
+            "0.1.3": 128,
             "0.1.4": 87,
-            "0.1.5": 514
+            "0.1.5": 569
           }
         }
       },
-      "through": "2026-12-04",
-      "total": 2176,
+      "through": "2026-12-06",
+      "total": 2180,
       "versions": {
         "ai@0.1.12": 1,
         "ai@0.1.13": 1,
         "ai@0.1.15": 1,
-        "ai@0.1.2": 3,
-        "ai@0.1.5": 3,
-        "ai@0.1.6": 3,
+        "ai@0.1.2": 2,
+        "ai@0.1.5": 2,
+        "ai@0.1.6": 2,
         "ai@0.1.7": 2,
         "ai@0.1.8": 3,
-        "bases@0.1.2": 9,
-        "bases@0.1.3": 10,
-        "bases@0.1.4": 10,
-        "bases@0.2.0": 11,
-        "bases@0.2.1": 10,
+        "bases@0.1.2": 8,
+        "bases@0.1.3": 9,
+        "bases@0.1.4": 9,
+        "bases@0.2.0": 9,
+        "bases@0.2.1": 11,
         "bases@0.3.0": 14,
         "bases@0.3.3": 8,
         "bases@0.3.4": 12,
@@ -301,21 +302,21 @@
         "bases@0.4.2": 8,
         "bases@0.4.3": 6,
         "bases@0.4.4": 21,
-        "beancount@0.1.3": 4,
+        "beancount@0.1.3": 7,
         "bookmarks@0.1.10": 8,
         "bookmarks@0.1.11": 8,
         "bookmarks@0.1.12": 8,
         "bookmarks@0.1.13": 7,
         "bookmarks@0.1.14": 5,
         "bookmarks@0.1.15": 15,
-        "bookmarks@0.1.2": 9,
-        "bookmarks@0.1.3": 10,
-        "bookmarks@0.1.4": 10,
+        "bookmarks@0.1.2": 8,
+        "bookmarks@0.1.3": 9,
+        "bookmarks@0.1.4": 9,
         "bookmarks@0.1.5": 10,
         "bookmarks@0.1.6": 11,
-        "history@0.1.2": 9,
-        "history@0.1.4": 10,
-        "history@0.2.0": 10,
+        "history@0.1.2": 8,
+        "history@0.1.4": 9,
+        "history@0.2.0": 9,
         "history@0.2.2": 9,
         "history@0.2.3": 11,
         "history@0.2.4": 7,
@@ -326,7 +327,8 @@
         "history@0.4.0": 8,
         "history@0.5.0": 7,
         "history@0.5.1": 12,
-        "lapis-canvas@0.2.0": 11,
+        "history@0.5.2": 1,
+        "lapis-canvas@0.2.0": 10,
         "lapis-canvas@0.2.1": 9,
         "lapis-canvas@0.2.2": 11,
         "lapis-canvas@0.3.2": 8,
@@ -337,7 +339,7 @@
         "lapis-canvas@0.4.2": 7,
         "lapis-canvas@0.4.3": 6,
         "lapis-canvas@0.4.4": 13,
-        "lapis-csv@0.2.0": 11,
+        "lapis-csv@0.2.0": 9,
         "lapis-csv@0.2.1": 10,
         "lapis-csv@0.2.10": 8,
         "lapis-csv@0.2.11": 5,
@@ -346,7 +348,7 @@
         "lapis-csv@0.2.6": 8,
         "lapis-csv@0.2.7": 9,
         "lapis-csv@0.2.9": 8,
-        "lapis-docx@0.2.0": 11,
+        "lapis-docx@0.2.0": 10,
         "lapis-docx@0.2.1": 13,
         "lapis-docx@0.2.2": 9,
         "lapis-docx@0.2.3": 16,
@@ -356,40 +358,40 @@
         "lapis-graph@0.1.13": 8,
         "lapis-graph@0.1.14": 6,
         "lapis-graph@0.1.15": 13,
-        "lapis-graph@0.1.2": 8,
-        "lapis-graph@0.1.3": 10,
-        "lapis-graph@0.1.4": 9,
+        "lapis-graph@0.1.2": 7,
+        "lapis-graph@0.1.3": 9,
+        "lapis-graph@0.1.4": 8,
         "lapis-graph@0.1.5": 10,
         "lapis-graph@0.1.6": 11,
-        "lapis-graph@2026.6.6": 12,
-        "lapis-markdown-lint@0.1.1": 9,
-        "lapis-markdown-lint@0.1.2": 10,
-        "lapis-markdown-lint@0.1.3": 13,
+        "lapis-graph@2026.6.6": 11,
+        "lapis-markdown-lint@0.1.1": 8,
+        "lapis-markdown-lint@0.1.2": 9,
+        "lapis-markdown-lint@0.1.3": 12,
         "lapis-markdown-lint@0.1.4": 12,
         "lapis-markdown-lint@0.1.5": 14,
-        "lapis-markdown-lint@2026.6.6": 11,
-        "lapis-notebook@0.2.2": 20,
-        "lapis-pdf@0.2.0": 11,
+        "lapis-markdown-lint@2026.6.6": 10,
+        "lapis-notebook@0.2.2": 18,
+        "lapis-pdf@0.2.0": 9,
         "lapis-pdf@0.2.1": 12,
         "lapis-pdf@0.2.2": 9,
         "lapis-pdf@0.2.3": 14,
-        "lapis-slides@0.1.0": 11,
-        "lapis-slides@0.1.1": 10,
+        "lapis-slides@0.1.0": 10,
+        "lapis-slides@0.1.1": 9,
         "lapis-slides@0.1.2": 12,
         "lapis-slides@0.1.3": 9,
         "lapis-slides@0.1.4": 12,
-        "lapis-source-editor@0.1.1": 10,
-        "lapis-source-editor@0.1.10": 8,
+        "lapis-source-editor@0.1.1": 8,
+        "lapis-source-editor@0.1.10": 9,
         "lapis-source-editor@0.1.11": 8,
-        "lapis-source-editor@0.1.12": 7,
+        "lapis-source-editor@0.1.12": 8,
         "lapis-source-editor@0.1.13": 6,
         "lapis-source-editor@0.1.14": 10,
-        "lapis-source-editor@0.1.2": 11,
-        "lapis-source-editor@0.1.3": 10,
+        "lapis-source-editor@0.1.2": 10,
+        "lapis-source-editor@0.1.3": 9,
         "lapis-source-editor@0.1.4": 9,
         "lapis-source-editor@0.1.5": 10,
         "lapis-source-editor@0.1.9": 8,
-        "lapis-transcripts@0.2.0": 11,
+        "lapis-transcripts@0.2.0": 9,
         "lapis-transcripts@0.2.1": 9,
         "lapis-transcripts@0.2.10": 6,
         "lapis-transcripts@0.2.11": 14,
@@ -398,34 +400,34 @@
         "lapis-transcripts@0.2.7": 9,
         "lapis-transcripts@0.2.8": 8,
         "lapis-transcripts@0.2.9": 8,
-        "markdown@0.1.3": 10,
-        "markdown@0.1.6": 10,
-        "markdown@0.2.0": 11,
-        "markdown@0.2.1": 11,
+        "markdown@0.1.3": 9,
+        "markdown@0.1.6": 9,
+        "markdown@0.2.0": 10,
+        "markdown@0.2.1": 10,
         "markdown@0.2.2": 10,
         "markdown@0.2.3": 10,
         "markdown@0.2.6": 8,
         "markdown@0.2.7": 7,
         "markdown@0.3.1": 8,
         "markdown@0.3.2": 7,
-        "markdown@0.3.3": 12,
+        "markdown@0.3.3": 14,
         "search@0.1.10": 8,
         "search@0.1.11": 7,
         "search@0.1.12": 8,
         "search@0.1.13": 7,
         "search@0.1.14": 6,
         "search@0.1.15": 8,
-        "search@0.1.2": 9,
-        "search@0.1.3": 10,
-        "search@0.1.4": 10,
+        "search@0.1.2": 8,
+        "search@0.1.3": 9,
+        "search@0.1.4": 9,
         "search@0.1.5": 9,
         "search@0.1.6": 10,
-        "spellcheck@0.1.1": 9,
-        "spellcheck@0.1.3": 10,
-        "spellcheck@0.1.4": 13,
+        "spellcheck@0.1.1": 8,
+        "spellcheck@0.1.3": 9,
+        "spellcheck@0.1.4": 12,
         "spellcheck@0.1.5": 12,
         "spellcheck@0.1.6": 13,
-        "tasks@0.1.2": 14,
+        "tasks@0.1.2": 12,
         "tasks@0.1.3": 8,
         "tasks@0.1.4": 8,
         "tasks@0.1.5": 7,
@@ -433,36 +435,36 @@
         "tasks@0.2.1": 8,
         "tasks@0.2.2": 7,
         "tasks@0.3.0": 6,
-        "tasks@0.4.0": 15,
-        "wordcount@0.1.1": 9,
-        "wordcount@0.1.2": 14,
-        "wordcount@0.1.3": 137,
+        "tasks@0.4.0": 16,
+        "wordcount@0.1.1": 8,
+        "wordcount@0.1.2": 13,
+        "wordcount@0.1.3": 128,
         "wordcount@0.1.4": 87,
-        "wordcount@0.1.5": 514
+        "wordcount@0.1.5": 569
       }
     },
     "7d": {
       "actions": {
-        "download": 463,
-        "unknown": 152
+        "download": 471,
+        "unknown": 108
       },
-      "from": "2026-11-28",
+      "from": "2026-11-30",
       "os": {
-        "unknown": 615
+        "unknown": 579
       },
       "platforms": {
-        "unknown": 152,
-        "web": 463
+        "unknown": 108,
+        "web": 471
       },
       "plugins": {
         "bases": {
-          "total": 44,
+          "total": 45,
           "versions": {
             "0.1.2": 3,
             "0.1.3": 3,
             "0.1.4": 3,
             "0.2.0": 3,
-            "0.2.1": 3,
+            "0.2.1": 4,
             "0.3.0": 3,
             "0.3.3": 3,
             "0.3.4": 3,
@@ -474,9 +476,9 @@
           }
         },
         "beancount": {
-          "total": 4,
+          "total": 6,
           "versions": {
-            "0.1.3": 4
+            "0.1.3": 6
           }
         },
         "bookmarks": {
@@ -496,7 +498,7 @@
           }
         },
         "history": {
-          "total": 40,
+          "total": 41,
           "versions": {
             "0.1.2": 3,
             "0.1.4": 3,
@@ -510,7 +512,8 @@
             "0.3.2": 3,
             "0.4.0": 3,
             "0.5.0": 3,
-            "0.5.1": 4
+            "0.5.1": 4,
+            "0.5.2": 1
           }
         },
         "lapis-canvas": {
@@ -544,10 +547,10 @@
           }
         },
         "lapis-docx": {
-          "total": 14,
+          "total": 13,
           "versions": {
             "0.2.0": 3,
-            "0.2.1": 4,
+            "0.2.1": 3,
             "0.2.2": 3,
             "0.2.3": 4
           }
@@ -606,12 +609,12 @@
           }
         },
         "lapis-source-editor": {
-          "total": 35,
+          "total": 37,
           "versions": {
             "0.1.1": 3,
-            "0.1.10": 3,
+            "0.1.10": 4,
             "0.1.11": 3,
-            "0.1.12": 3,
+            "0.1.12": 4,
             "0.1.13": 3,
             "0.1.14": 5,
             "0.1.2": 3,
@@ -636,7 +639,7 @@
           }
         },
         "markdown": {
-          "total": 35,
+          "total": 37,
           "versions": {
             "0.1.3": 3,
             "0.1.6": 3,
@@ -648,7 +651,7 @@
             "0.2.7": 3,
             "0.3.1": 3,
             "0.3.2": 3,
-            "0.3.3": 5
+            "0.3.3": 7
           }
         },
         "search": {
@@ -678,7 +681,7 @@
           }
         },
         "tasks": {
-          "total": 36,
+          "total": 37,
           "versions": {
             "0.1.2": 3,
             "0.1.3": 3,
@@ -688,28 +691,28 @@
             "0.2.1": 3,
             "0.2.2": 4,
             "0.3.0": 4,
-            "0.4.0": 10
+            "0.4.0": 11
           }
         },
         "wordcount": {
-          "total": 146,
+          "total": 102,
           "versions": {
             "0.1.1": 3,
             "0.1.2": 3,
             "0.1.3": 3,
             "0.1.4": 3,
-            "0.1.5": 134
+            "0.1.5": 90
           }
         }
       },
-      "through": "2026-12-04",
-      "total": 615,
+      "through": "2026-12-06",
+      "total": 579,
       "versions": {
         "bases@0.1.2": 3,
         "bases@0.1.3": 3,
         "bases@0.1.4": 3,
         "bases@0.2.0": 3,
-        "bases@0.2.1": 3,
+        "bases@0.2.1": 4,
         "bases@0.3.0": 3,
         "bases@0.3.3": 3,
         "bases@0.3.4": 3,
@@ -718,7 +721,7 @@
         "bases@0.4.2": 3,
         "bases@0.4.3": 3,
         "bases@0.4.4": 8,
-        "beancount@0.1.3": 4,
+        "beancount@0.1.3": 6,
         "bookmarks@0.1.10": 3,
         "bookmarks@0.1.11": 2,
         "bookmarks@0.1.12": 3,
@@ -743,6 +746,7 @@
         "history@0.4.0": 3,
         "history@0.5.0": 3,
         "history@0.5.1": 4,
+        "history@0.5.2": 1,
         "lapis-canvas@0.2.0": 3,
         "lapis-canvas@0.2.1": 3,
         "lapis-canvas@0.2.2": 3,
@@ -764,7 +768,7 @@
         "lapis-csv@0.2.7": 3,
         "lapis-csv@0.2.9": 3,
         "lapis-docx@0.2.0": 3,
-        "lapis-docx@0.2.1": 4,
+        "lapis-docx@0.2.1": 3,
         "lapis-docx@0.2.2": 3,
         "lapis-docx@0.2.3": 4,
         "lapis-graph@0.1.10": 3,
@@ -796,9 +800,9 @@
         "lapis-slides@0.1.3": 3,
         "lapis-slides@0.1.4": 3,
         "lapis-source-editor@0.1.1": 3,
-        "lapis-source-editor@0.1.10": 3,
+        "lapis-source-editor@0.1.10": 4,
         "lapis-source-editor@0.1.11": 3,
-        "lapis-source-editor@0.1.12": 3,
+        "lapis-source-editor@0.1.12": 4,
         "lapis-source-editor@0.1.13": 3,
         "lapis-source-editor@0.1.14": 5,
         "lapis-source-editor@0.1.2": 3,
@@ -825,7 +829,7 @@
         "markdown@0.2.7": 3,
         "markdown@0.3.1": 3,
         "markdown@0.3.2": 3,
-        "markdown@0.3.3": 5,
+        "markdown@0.3.3": 7,
         "search@0.1.10": 3,
         "search@0.1.11": 2,
         "search@0.1.12": 3,
@@ -850,26 +854,26 @@
         "tasks@0.2.1": 3,
         "tasks@0.2.2": 4,
         "tasks@0.3.0": 4,
-        "tasks@0.4.0": 10,
+        "tasks@0.4.0": 11,
         "wordcount@0.1.1": 3,
         "wordcount@0.1.2": 3,
         "wordcount@0.1.3": 3,
         "wordcount@0.1.4": 3,
-        "wordcount@0.1.5": 134
+        "wordcount@0.1.5": 90
       }
     },
     "lifetime": {
       "actions": {
-        "download": 1756,
-        "unknown": 1229
+        "download": 1765,
+        "unknown": 1285
       },
       "from": "2026-09-05",
       "os": {
-        "unknown": 2985
+        "unknown": 3050
       },
       "platforms": {
-        "unknown": 1229,
-        "web": 1756
+        "unknown": 1285,
+        "web": 1765
       },
       "plugins": {
         "ai": {
@@ -886,13 +890,13 @@
           }
         },
         "bases": {
-          "total": 232,
+          "total": 233,
           "versions": {
             "0.1.2": 40,
             "0.1.3": 15,
             "0.1.4": 70,
             "0.2.0": 13,
-            "0.2.1": 10,
+            "0.2.1": 11,
             "0.3.0": 14,
             "0.3.3": 8,
             "0.3.4": 12,
@@ -904,9 +908,9 @@
           }
         },
         "beancount": {
-          "total": 4,
+          "total": 7,
           "versions": {
-            "0.1.3": 4
+            "0.1.3": 7
           }
         },
         "bookmarks": {
@@ -926,7 +930,7 @@
           }
         },
         "history": {
-          "total": 153,
+          "total": 154,
           "versions": {
             "0.1.2": 40,
             "0.1.4": 15,
@@ -940,7 +944,8 @@
             "0.3.2": 8,
             "0.4.0": 8,
             "0.5.0": 7,
-            "0.5.1": 12
+            "0.5.1": 12,
+            "0.5.2": 1
           }
         },
         "lapis-canvas": {
@@ -1036,12 +1041,12 @@
           }
         },
         "lapis-source-editor": {
-          "total": 133,
+          "total": 135,
           "versions": {
             "0.1.1": 39,
-            "0.1.10": 8,
+            "0.1.10": 9,
             "0.1.11": 8,
-            "0.1.12": 7,
+            "0.1.12": 8,
             "0.1.13": 6,
             "0.1.14": 10,
             "0.1.2": 16,
@@ -1066,7 +1071,7 @@
           }
         },
         "markdown": {
-          "total": 144,
+          "total": 146,
           "versions": {
             "0.1.3": 40,
             "0.1.6": 17,
@@ -1078,7 +1083,7 @@
             "0.2.7": 7,
             "0.3.1": 8,
             "0.3.2": 7,
-            "0.3.3": 12
+            "0.3.3": 14
           }
         },
         "search": {
@@ -1108,7 +1113,7 @@
           }
         },
         "tasks": {
-          "total": 83,
+          "total": 84,
           "versions": {
             "0.1.2": 16,
             "0.1.3": 8,
@@ -1118,22 +1123,22 @@
             "0.2.1": 8,
             "0.2.2": 7,
             "0.3.0": 6,
-            "0.4.0": 15
+            "0.4.0": 16
           }
         },
         "wordcount": {
-          "total": 982,
+          "total": 1037,
           "versions": {
             "0.1.1": 41,
             "0.1.2": 121,
             "0.1.3": 219,
             "0.1.4": 87,
-            "0.1.5": 514
+            "0.1.5": 569
           }
         }
       },
-      "through": "2026-12-04",
-      "total": 2985,
+      "through": "2026-12-06",
+      "total": 3050,
       "versions": {
         "ai@0.1.12": 1,
         "ai@0.1.13": 1,
@@ -1147,7 +1152,7 @@
         "bases@0.1.3": 15,
         "bases@0.1.4": 70,
         "bases@0.2.0": 13,
-        "bases@0.2.1": 10,
+        "bases@0.2.1": 11,
         "bases@0.3.0": 14,
         "bases@0.3.3": 8,
         "bases@0.3.4": 12,
@@ -1156,7 +1161,7 @@
         "bases@0.4.2": 8,
         "bases@0.4.3": 6,
         "bases@0.4.4": 21,
-        "beancount@0.1.3": 4,
+        "beancount@0.1.3": 7,
         "bookmarks@0.1.10": 8,
         "bookmarks@0.1.11": 8,
         "bookmarks@0.1.12": 8,
@@ -1181,6 +1186,7 @@
         "history@0.4.0": 8,
         "history@0.5.0": 7,
         "history@0.5.1": 12,
+        "history@0.5.2": 1,
         "lapis-canvas@0.2.0": 13,
         "lapis-canvas@0.2.1": 9,
         "lapis-canvas@0.2.2": 11,
@@ -1234,9 +1240,9 @@
         "lapis-slides@0.1.3": 9,
         "lapis-slides@0.1.4": 12,
         "lapis-source-editor@0.1.1": 39,
-        "lapis-source-editor@0.1.10": 8,
+        "lapis-source-editor@0.1.10": 9,
         "lapis-source-editor@0.1.11": 8,
-        "lapis-source-editor@0.1.12": 7,
+        "lapis-source-editor@0.1.12": 8,
         "lapis-source-editor@0.1.13": 6,
         "lapis-source-editor@0.1.14": 10,
         "lapis-source-editor@0.1.2": 16,
@@ -1263,7 +1269,7 @@
         "markdown@0.2.7": 7,
         "markdown@0.3.1": 8,
         "markdown@0.3.2": 7,
-        "markdown@0.3.3": 12,
+        "markdown@0.3.3": 14,
         "search@0.1.10": 8,
         "search@0.1.11": 7,
         "search@0.1.12": 8,
@@ -1288,16 +1294,16 @@
         "tasks@0.2.1": 8,
         "tasks@0.2.2": 7,
         "tasks@0.3.0": 6,
-        "tasks@0.4.0": 15,
+        "tasks@0.4.0": 16,
         "wordcount@0.1.1": 41,
         "wordcount@0.1.2": 121,
         "wordcount@0.1.3": 219,
         "wordcount@0.1.4": 87,
-        "wordcount@0.1.5": 514
+        "wordcount@0.1.5": 569
       }
     }
   },
   "schemaVersion": 1,
-  "through": "2026-12-04",
+  "through": "2026-12-06",
   "trackedSince": "2026-09-05"
 }
