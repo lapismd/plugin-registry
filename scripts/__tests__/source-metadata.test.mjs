@@ -38,6 +38,35 @@ test("source schema accepts the presentation identity icon", async () => {
   );
 });
 
+test("source schema accepts the workflow identity icon", async () => {
+  await assert.doesNotReject(
+    validatePluginSource({
+      schemaVersion: 1,
+      categories: ["automation"],
+      highlights: ["Run vault commands from triggers."],
+      appearance: { icon: "workflow", accent: "#0B63D6" },
+      gallery: registryGallery(),
+      content: { overview: "README.md", changelog: "CHANGELOG.md" },
+    }),
+  );
+});
+
+test("the source schema, media schema and site icon map list the same icons", async () => {
+  const read = async (file) => await readFile(file, "utf8");
+  const source = JSON.parse(await read("schemas/plugin-source.schema.json"));
+  const media = JSON.parse(await read("schemas/plugin-media.schema.json"));
+  const fromSource = source.$defs.iconName.enum;
+  const fromMedia = media.$defs.appearance.properties.icon.enum;
+  const map = (await read("src/components/PluginIdentity.astro")).match(
+    /const icons = \{([\s\S]*?)\n\};/,
+  )[1];
+  const fromSite = [...map.matchAll(/^\s+"?([a-z0-9-]+)"?:/gm)].map(
+    (match) => match[1],
+  );
+  assert.deepEqual([...fromMedia].sort(), [...fromSource].sort());
+  assert.deepEqual([...fromSite].sort(), [...fromSource].sort());
+});
+
 test("V2 preserves themed logos, manifest author URL and exact structured notes", async (t) => {
   const fixture = await fixtureDir();
   t.after(() => rm(fixture.root, { recursive: true, force: true }));
