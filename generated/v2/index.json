@@ -1333,6 +1333,68 @@
       ],
       "schemaVersion": 2,
       "status": "active"
+    },
+    {
+      "appearance": {
+        "accent": "#0B63D6",
+        "icon": "workflow",
+        "logo": {
+          "alt": "Two connected workflow steps on a blue tile",
+          "images": {
+            "dark": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "3825928f419b2847760bb66f7d56b285d99452fb9a4089b9d029908acd9874e2",
+              "size": 5471,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/ce31d7b323f25b7d193f6415938791f2c0a111ca/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/workflows/3825928f419b2847760bb66f7d56b285d99452fb9a4089b9d029908acd9874e2.png",
+              "width": 256
+            },
+            "light": {
+              "height": 256,
+              "mediaType": "image/png",
+              "sha256": "a5190fac38c2a42667e2b45e8263053f0cd9b90534e90afa276d3f07fefc0d2e",
+              "size": 5314,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/ce31d7b323f25b7d193f6415938791f2c0a111ca/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/workflows/a5190fac38c2a42667e2b45e8263053f0cd9b90534e90afa276d3f07fefc0d2e.png",
+              "width": 256
+            }
+          }
+        }
+      },
+      "author": "Lapis Notes",
+      "authorUrl": "https://github.com/lapismd",
+      "badges": [
+        "official",
+        "verified"
+      ],
+      "categories": [
+        "productivity"
+      ],
+      "channel": "official",
+      "contributes": {},
+      "description": "Declarative vault workflows: triggers, executors, runs and logs.",
+      "detail": "plugins/workflows.json",
+      "id": "workflows",
+      "latestRelease": {
+        "bundleSize": 733550,
+        "releasedAt": "2026-12-09T22:14:23.000Z"
+      },
+      "latestVersion": "0.1.1",
+      "links": {},
+      "minAppVersion": "0.0.1",
+      "name": "Workflows",
+      "owner": {
+        "name": "Lapis Notes",
+        "url": "https://github.com/lapismd/lapis-plugin-workflows",
+        "verified": true
+      },
+      "platforms": [
+        "web",
+        "desktop"
+      ],
+      "schemaVersion": 2,
+      "status": "active"
     }
   ],
   "schemaVersion": 2,
@@ -1340,7 +1402,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "33I+yYjfamM6ZftqwrhYdpZapDkoqwnZUKhGZlZOHL/l4Z8iJ1P89fXekFScDmPEBKM97eS6F4PIA1bo43epDQ=="
+      "sig": "+olR2Mv5bkZXlAYjy8bIFUzlb1rmBtSerdp8bJfQJ4m2S/WLHRleV8K9yTa+PdRUOzy28CZpaVqp6Mu/k3pUAg=="
     }
   ]
 }
