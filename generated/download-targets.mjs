@@ -991,6 +991,12 @@ export const downloadTargets = {
       "pluginId": "workflows",
       "status": "active",
       "version": "0.1.1"
+    },
+    "workflows@0.1.2": {
+      "originUrl": "https://github.com/lapismd/lapis-plugin-workflows/releases/download/%40lapis-notes/lapis-plugin-workflows%400.1.2/workflows-0.1.2.lapis-plugin",
+      "pluginId": "workflows",
+      "status": "active",
+      "version": "0.1.2"
     }
   }
 };

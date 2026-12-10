@@ -1336,27 +1336,27 @@
     },
     {
       "appearance": {
-        "accent": "#0B63D6",
+        "accent": "#0B6EF0",
         "icon": "workflow",
         "logo": {
-          "alt": "Two connected workflow steps on a blue tile",
+          "alt": "Three linked workflow steps: a gear trigger, a task list and a completed check",
           "images": {
             "dark": {
               "height": 256,
               "mediaType": "image/png",
-              "sha256": "3825928f419b2847760bb66f7d56b285d99452fb9a4089b9d029908acd9874e2",
-              "size": 5471,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/ce31d7b323f25b7d193f6415938791f2c0a111ca/registry-assets/icon-dark.png",
-              "url": "https://registry.lapis.md/v2/assets/workflows/3825928f419b2847760bb66f7d56b285d99452fb9a4089b9d029908acd9874e2.png",
+              "sha256": "938d0ca322402d5ad244d3beeb0b044636cb6fcd59dc4f22f238e2b12925dd04",
+              "size": 6072,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/77574dec35381cb0237f0f4bca5e0e2fe6141d97/registry-assets/icon-dark.png",
+              "url": "https://registry.lapis.md/v2/assets/workflows/938d0ca322402d5ad244d3beeb0b044636cb6fcd59dc4f22f238e2b12925dd04.png",
               "width": 256
             },
             "light": {
               "height": 256,
               "mediaType": "image/png",
-              "sha256": "a5190fac38c2a42667e2b45e8263053f0cd9b90534e90afa276d3f07fefc0d2e",
-              "size": 5314,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/ce31d7b323f25b7d193f6415938791f2c0a111ca/registry-assets/icon-light.png",
-              "url": "https://registry.lapis.md/v2/assets/workflows/a5190fac38c2a42667e2b45e8263053f0cd9b90534e90afa276d3f07fefc0d2e.png",
+              "sha256": "ee4557677ebd526ed47a60c84e4a4552e9e1ed23b207191d9dad3e1a2ee40dbb",
+              "size": 6070,
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/77574dec35381cb0237f0f4bca5e0e2fe6141d97/registry-assets/icon-light.png",
+              "url": "https://registry.lapis.md/v2/assets/workflows/ee4557677ebd526ed47a60c84e4a4552e9e1ed23b207191d9dad3e1a2ee40dbb.png",
               "width": 256
             }
           }
@@ -1377,10 +1377,10 @@
       "detail": "plugins/workflows.json",
       "id": "workflows",
       "latestRelease": {
-        "bundleSize": 733550,
-        "releasedAt": "2026-12-09T22:14:23.000Z"
+        "bundleSize": 733551,
+        "releasedAt": "2026-12-09T23:54:45.000Z"
       },
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.1.2",
       "links": {},
       "minAppVersion": "0.0.1",
       "name": "Workflows",
@@ -1402,7 +1402,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "h+c08ggNgy7EXS9qiSKZMm/cZYWlt5Lb9BsxmxyCoP1IJy5WGUv8zKIMWE/qJ+/1dalWwBln1LPXDR5dL/eECQ=="
+      "sig": "6ARVaEwT9YgY5wyEqp1rURgkauDb/z4yM8WzIyuyo6Y9SFi9clw+3gKMANvgQ9PmgjNmApSHOVJcTQ8GQDBaBg=="
     }
   ]
 }
