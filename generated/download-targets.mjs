@@ -212,6 +212,12 @@ export const downloadTargets = {
       "status": "active",
       "version": "0.1.2"
     },
+    "contacts@0.1.3": {
+      "originUrl": "https://github.com/lapismd/lapis-plugin-contacts/releases/download/%40lapis-notes/lapis-plugin-contacts%400.1.3/contacts-0.1.3.lapis-plugin",
+      "pluginId": "contacts",
+      "status": "active",
+      "version": "0.1.3"
+    },
     "history@0.1.2": {
       "originUrl": "https://github.com/lapismd/lapis-plugins/releases/download/history%400.1.2/history-0.1.2.lapis-plugin",
       "pluginId": "history",

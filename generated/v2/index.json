@@ -243,7 +243,7 @@
               "mediaType": "image/png",
               "sha256": "15ae51ac773dc9b91547f595bd649f419aa673c55daf0bf5dc743fbbfe08f10a",
               "size": 16348,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-contacts/6527b3988717a41ec559c138e3533614f2b77820/registry-assets/icon-dark.png",
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-contacts/dd7df4ebb75809d586bff91414bb4dbd0ee0dcd7/registry-assets/icon-dark.png",
               "url": "https://registry.lapis.md/v2/assets/contacts/15ae51ac773dc9b91547f595bd649f419aa673c55daf0bf5dc743fbbfe08f10a.png",
               "width": 256
             },
@@ -252,7 +252,7 @@
               "mediaType": "image/png",
               "sha256": "80fc0175d56fb002231f701d77536195b96e5d1ea83f0e805f0b5fda49911a95",
               "size": 18214,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-contacts/6527b3988717a41ec559c138e3533614f2b77820/registry-assets/icon-light.png",
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-contacts/dd7df4ebb75809d586bff91414bb4dbd0ee0dcd7/registry-assets/icon-light.png",
               "url": "https://registry.lapis.md/v2/assets/contacts/80fc0175d56fb002231f701d77536195b96e5d1ea83f0e805f0b5fda49911a95.png",
               "width": 256
             }
@@ -274,10 +274,10 @@
       "detail": "plugins/contacts.json",
       "id": "contacts",
       "latestRelease": {
-        "bundleSize": 3212930,
-        "releasedAt": "2026-12-07T02:16:48.000Z"
+        "bundleSize": 3214237,
+        "releasedAt": "2026-12-07T22:23:51.000Z"
       },
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.1.3",
       "links": {},
       "minAppVersion": "0.0.1",
       "name": "Contacts",
@@ -1402,7 +1402,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "+olR2Mv5bkZXlAYjy8bIFUzlb1rmBtSerdp8bJfQJ4m2S/WLHRleV8K9yTa+PdRUOzy28CZpaVqp6Mu/k3pUAg=="
+      "sig": "h+c08ggNgy7EXS9qiSKZMm/cZYWlt5Lb9BsxmxyCoP1IJy5WGUv8zKIMWE/qJ+/1dalWwBln1LPXDR5dL/eECQ=="
     }
   ]
 }
