@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_release",
+  "client_payload": {
+    "asset_name": "workflows-0.1.2.lapis-plugin",
+    "package_name": "@lapis-notes/lapis-plugin-workflows",
+    "plugin_id": "workflows",
+    "release_tag": "@lapis-notes/lapis-plugin-workflows@0.1.2",
+    "repository": "lapismd/lapis-plugin-workflows",
+    "source_commit": "77574dec35381cb0237f0f4bca5e0e2fe6141d97",
+    "version": "0.1.2",
+  },
+}
