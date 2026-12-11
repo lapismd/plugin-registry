@@ -1,0 +1,1417 @@
+{
+  "dataset": "lapis_plugin_downloads_v1",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-11T20:47:30.363Z",
+  "metric": "approximate_redirect_requests",
+  "rows": [
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.3.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.3.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.3.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.4.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.4.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.4.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.4.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "bases",
+      "version": "0.4.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "beancount",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.10"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.11"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.12"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.13"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.14"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.15"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.5"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "bookmarks",
+      "version": "0.1.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "contacts",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "contacts",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.2.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "linux",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.2.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.2.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.3.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.3.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.3.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.4.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.5.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.5.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "history",
+      "version": "0.5.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.3.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.3.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.3.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.3.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.3.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.4.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.4.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.4.2"
+    },
+    {
+      "action": "download",
+      "count": 4,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.4.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.4.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-canvas",
+      "version": "0.4.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-comments",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-comments",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.10"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.11"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.12"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.7"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-csv",
+      "version": "0.2.9"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-docx",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-docx",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-docx",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-docx",
+      "version": "0.2.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.10"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.11"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.12"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.13"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.14"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.15"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "linux",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.5"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "0.1.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-graph",
+      "version": "2026.6.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-markdown-lint",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-markdown-lint",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-markdown-lint",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-markdown-lint",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-markdown-lint",
+      "version": "0.1.5"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-markdown-lint",
+      "version": "2026.6.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-notebook",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-pdf",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-pdf",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-pdf",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "linux",
+      "platform": "web",
+      "pluginId": "lapis-pdf",
+      "version": "0.2.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 3,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-slides",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.10"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.11"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.12"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.13"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.14"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "linux",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.5"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.9"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "lapis-source-editor",
+      "version": "0.1.9"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.10"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.11"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.7"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.8"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "lapis-transcripts",
+      "version": "0.2.9"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.1.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.2.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.2.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.2.7"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.2.7"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.3.1"
+    },
+    {
+      "action": "download",
+      "count": 2,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.3.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.3.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "markdown",
+      "version": "0.3.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.10"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.11"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.11"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.12"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.13"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.13"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.14"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.15"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "linux",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.5"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "search",
+      "version": "0.1.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "spellcheck",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "spellcheck",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "linux",
+      "platform": "web",
+      "pluginId": "spellcheck",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "spellcheck",
+      "version": "0.1.6"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.1.5"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "linux",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.2.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.2.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.2.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "linux",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.3.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.3.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "unknown",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.4.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "tasks",
+      "version": "0.4.0"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "wordcount",
+      "version": "0.1.1"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "wordcount",
+      "version": "0.1.2"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "wordcount",
+      "version": "0.1.3"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "macos",
+      "platform": "web",
+      "pluginId": "wordcount",
+      "version": "0.1.4"
+    },
+    {
+      "action": "download",
+      "count": 1,
+      "os": "windows",
+      "platform": "web",
+      "pluginId": "wordcount",
+      "version": "0.1.5"
+    },
+    {
+      "action": "unknown",
+      "count": 4,
+      "os": "unknown",
+      "platform": "unknown",
+      "pluginId": "wordcount",
+      "version": "0.1.5"
+    }
+  ],
+  "schemaVersion": 1
+}
