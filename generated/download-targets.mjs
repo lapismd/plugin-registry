@@ -140,6 +140,12 @@ export const downloadTargets = {
       "status": "active",
       "version": "0.1.3"
     },
+    "beancount@0.2.1": {
+      "originUrl": "https://github.com/lapismd/lapis-plugin-beancount/releases/download/v0.2.1/beancount-0.2.1.lapis-plugin",
+      "pluginId": "beancount",
+      "status": "active",
+      "version": "0.2.1"
+    },
     "bookmarks@0.1.10": {
       "originUrl": "https://github.com/lapismd/lapis-plugins/releases/download/bookmarks%400.1.10/bookmarks-0.1.10.lapis-plugin",
       "pluginId": "bookmarks",
