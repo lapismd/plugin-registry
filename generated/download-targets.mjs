@@ -572,6 +572,12 @@ export const downloadTargets = {
       "status": "active",
       "version": "0.2.2"
     },
+    "lapis-notebook@0.3.1": {
+      "originUrl": "https://github.com/lapismd/lapis-plugin-notebook/releases/download/v0.3.1/lapis-notebook-0.3.1.lapis-plugin",
+      "pluginId": "lapis-notebook",
+      "status": "active",
+      "version": "0.3.1"
+    },
     "lapis-pdf@0.2.0": {
       "originUrl": "https://github.com/lapismd/lapis-plugins/releases/download/pdf%400.2.0/lapis-pdf-0.2.0.lapis-plugin",
       "pluginId": "lapis-pdf",
