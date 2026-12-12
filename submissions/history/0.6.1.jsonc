@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "action": "plugin_release",
+  "client_payload": {
+    "asset_name": "history-0.6.1.lapis-plugin",
+    "package_name": "@lapis-notes/history",
+    "plugin_id": "history",
+    "release_tag": "history@0.6.1",
+    "repository": "lapismd/lapis-plugins",
+    "source_commit": "831bf86c059a21e002ef74173800e77efd8f3f31",
+    "version": "0.6.1",
+  },
+}
