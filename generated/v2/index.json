@@ -117,7 +117,7 @@
               "mediaType": "image/png",
               "sha256": "dae8fa1b9696d97bf50f7d5a252ebf74832bc7fd097432f9cd0cfe3cf3bf83ef",
               "size": 70444,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-beancount/2338fcf968f5675feed94ee0959a35beb5e5cc39/registry-assets/icon-dark.png",
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-beancount/e206b66a322e1ad433b519622d61140f40ad986b/registry-assets/icon-dark.png",
               "url": "https://registry.lapis.md/v2/assets/beancount/dae8fa1b9696d97bf50f7d5a252ebf74832bc7fd097432f9cd0cfe3cf3bf83ef.png",
               "width": 256
             },
@@ -126,7 +126,7 @@
               "mediaType": "image/png",
               "sha256": "8fb1d063e2b7cd2abf463c7e0ddb9777ee5962182ac4251b9de3ba4089925df4",
               "size": 68844,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-beancount/2338fcf968f5675feed94ee0959a35beb5e5cc39/registry-assets/icon-light.png",
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-beancount/e206b66a322e1ad433b519622d61140f40ad986b/registry-assets/icon-light.png",
               "url": "https://registry.lapis.md/v2/assets/beancount/8fb1d063e2b7cd2abf463c7e0ddb9777ee5962182ac4251b9de3ba4089925df4.png",
               "width": 256
             }
@@ -149,10 +149,10 @@
       "detail": "plugins/beancount.json",
       "id": "beancount",
       "latestRelease": {
-        "bundleSize": 1093361,
-        "releasedAt": "2026-11-29T18:41:55.000Z"
+        "bundleSize": 1332482,
+        "releasedAt": "2026-12-12T00:33:04.000Z"
       },
-      "latestVersion": "0.1.3",
+      "latestVersion": "0.2.1",
       "links": {},
       "minAppVersion": "0.0.1",
       "name": "Beancount",
@@ -1402,7 +1402,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "6ARVaEwT9YgY5wyEqp1rURgkauDb/z4yM8WzIyuyo6Y9SFi9clw+3gKMANvgQ9PmgjNmApSHOVJcTQ8GQDBaBg=="
+      "sig": "rGM8rFZ7RhaPaFx0f64Jj2VImSirjWWbNYyAI0PmnDh8LyoJ7KFKPsQpAyTh/4DZ1bz/VZ3vv9PUQwgW6Lx3Cg=="
     }
   ]
 }
