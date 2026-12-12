@@ -438,10 +438,10 @@
       "detail": "plugins/lapis-comments.json",
       "id": "lapis-comments",
       "latestRelease": {
-        "bundleSize": 3087182,
-        "releasedAt": "2026-12-06T23:53:09.000Z"
+        "bundleSize": 3091171,
+        "releasedAt": "2026-12-12T19:27:52.000Z"
       },
-      "latestVersion": "0.2.0",
+      "latestVersion": "0.3.0",
       "links": {},
       "minAppVersion": "0.1.0",
       "name": "Comments",
@@ -1402,7 +1402,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "qAZljaeHn1WZYg2hNVrxbhBWDD6ywmEVwnZ9JfUtH78EgcL3LHI6EZdBF5JOv5kKl+VBML67naqJaa4mT7aDDg=="
+      "sig": "u+mDKcl12ixMreD3GHEdlHjL9Rr9vzEk1crmKTkB/pcej81dbbABmU9RahUnCUjonDnpRHnnwhNEpGdTkkybDA=="
     }
   ]
 }
