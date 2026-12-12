@@ -1346,7 +1346,7 @@
               "mediaType": "image/png",
               "sha256": "938d0ca322402d5ad244d3beeb0b044636cb6fcd59dc4f22f238e2b12925dd04",
               "size": 6072,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/77574dec35381cb0237f0f4bca5e0e2fe6141d97/registry-assets/icon-dark.png",
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/923132c6cc1d9971f1a9a8c3552bf0ee9ffc9456/registry-assets/icon-dark.png",
               "url": "https://registry.lapis.md/v2/assets/workflows/938d0ca322402d5ad244d3beeb0b044636cb6fcd59dc4f22f238e2b12925dd04.png",
               "width": 256
             },
@@ -1355,7 +1355,7 @@
               "mediaType": "image/png",
               "sha256": "ee4557677ebd526ed47a60c84e4a4552e9e1ed23b207191d9dad3e1a2ee40dbb",
               "size": 6070,
-              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/77574dec35381cb0237f0f4bca5e0e2fe6141d97/registry-assets/icon-light.png",
+              "sourceUrl": "https://raw.githubusercontent.com/lapismd/lapis-plugin-workflows/923132c6cc1d9971f1a9a8c3552bf0ee9ffc9456/registry-assets/icon-light.png",
               "url": "https://registry.lapis.md/v2/assets/workflows/ee4557677ebd526ed47a60c84e4a4552e9e1ed23b207191d9dad3e1a2ee40dbb.png",
               "width": 256
             }
@@ -1377,10 +1377,10 @@
       "detail": "plugins/workflows.json",
       "id": "workflows",
       "latestRelease": {
-        "bundleSize": 733551,
-        "releasedAt": "2026-12-09T23:54:45.000Z"
+        "bundleSize": 935656,
+        "releasedAt": "2026-12-12T12:55:52.000Z"
       },
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.3.0",
       "links": {},
       "minAppVersion": "0.0.1",
       "name": "Workflows",
@@ -1402,7 +1402,7 @@
     {
       "alg": "ed25519",
       "keyId": "lapis-registry-2026-06",
-      "sig": "aRqjCHMwVFsU4aQqlRu7dGikN7gdPF3iFRdTJ1epHIivYEWPn6bRHGpZIt99hV7Ut4oSlzcmGz3JFeTIktm+Ag=="
+      "sig": "9WyDqOYWapfXlrtDyWTF9Gkbk3oypL+zxNiaS3zOZ5W/c/e+qeS23T5HqcJvTTxx8woDsQIX4OK76BzrwHf9Aw=="
     }
   ]
 }
